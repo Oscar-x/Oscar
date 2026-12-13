@@ -1,0 +1,1149 @@
+﻿<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content"><title>拾页 · 世界书架</title>
+<style>
+*{box-sizing:border-box}body{background:#f7f5ee;color:#263e38;margin:auto;width:min(920px,92%);font:16px/1.85 system-ui}header,nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{padding:24px 0;border-bottom:1px solid #ccc9ba;margin-bottom:44px}strong,h1,h2,article{font-family:Georgia,"Songti SC",SimSun,serif}strong{font-size:24px;letter-spacing:5px}i{background:#a44830;color:white;font:20px serif;padding:6px;border-radius:3px}span{flex:1}h1{font-size:36px;margin:8px 0}h2{margin:8px 0}small,footer{color:#6c766f;font-size:14px}button,input,textarea,select{font:inherit;color:inherit;background:#fffdf7;border:1px solid #d5d6ca;padding:8px 14px;border-radius:7px}button{cursor:pointer;font-size:15px}button:hover{border-color:#376555;background:#e6ede4}.go{background:#225849;color:white;border-color:transparent}.go:hover{background:#143c32}input,textarea,select{display:block;width:100%;margin:4px 0 16px}textarea{min-height:95px}main{margin-bottom:60px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px;margin:24px 0}section{padding:22px 26px;background:#fffdf8;border:1px solid #e3dfd3;border-left:6px solid #477363;border-radius:5px;overflow-wrap:anywhere}section:nth-child(even){border-left-color:#b36a43}p,article{white-space:pre-wrap;overflow-wrap:anywhere}article{font-size:20px;line-height:2;margin:26px 0}details{margin:18px 0}summary{cursor:pointer}form,.page{max-width:690px;margin:auto}footer{border-top:1px solid #ddd9cb;padding:18px 0}b{color:#a44830}dialog{width:min(460px,94%);border:0;border-radius:10px;padding:28px;color:inherit}dialog::backdrop{background:#132d2866}#notice{color:#a44830}button:disabled{opacity:.55}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}.pair label{min-width:0}.tools{justify-content:flex-end;margin-bottom:18px}.tools button,.fork{background:transparent;color:inherit;font-size:14px;padding:4px 9px}.fork{margin-top:18px}article{font-size:var(--size);line-height:2.1;letter-spacing:.04em;margin:36px 0}#opts{display:grid;gap:10px}#opts button{text-align:left;padding:13px 20px}#opts button:before{content:'◇';margin-right:15px;color:#a96945}.focus header,.focus footer,.focus .page>details,.focus .page>small{display:none}.focus .page{margin-top:24px}.night{color:#e0d7c4;background:#1c2425;color-scheme:dark}.night :is(section,button,input,select,textarea,dialog){background:#283335;color:#e0d7c4;border-color:#465455}.night button:hover{background:#3a4d49}.night small,.night footer{color:#b0bfb9}.night b{color:#ecac7a}@media(max-width:560px){.pair{display:block}header{margin-bottom:20px}.tools{gap:4px}.tools button{padding:4px 6px}}
+article.novel{white-space:normal;line-height:1.95;letter-spacing:normal;line-break:strict;text-align:justify}
+.novel p{margin:0;text-indent:2em;white-space:pre-wrap;overflow-wrap:anywhere}
+.novel p+p{margin-top:.62em}.sheetHeading{break-after:avoid;break-inside:avoid;margin:0 0 12px;padding:0 4px 8px;border-bottom:1px solid #a6afa3}.sheetHeading small{font-size:13px}.sheetHeading h2{font-size:20px;line-height:1.4;margin:4px 0}.sheetHeading b{font-size:14px}.sheetHeading{break-after:avoid;break-inside:avoid;margin:0 0 12px;padding:0 4px 8px;border-bottom:1px solid #a6afa3}.sheetHeading small{font-size:13px}.sheetHeading h2{font-size:20px;line-height:1.4;margin:4px 0}.sheetHeading b{font-size:14px}
+details .novel{margin:18px 0 28px}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;background:#f7f5ee}html:has(body.night){background:#1c2425}
+body{width:min(960px,100%);padding:env(safe-area-inset-top) max(16px,env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));min-height:100vh;min-height:100dvh}
+dialog{max-height:86vh;max-height:86dvh;overflow:auto;overscroll-behavior:contain}
+button,summary{touch-action:manipulation;min-height:44px}input,textarea,select{font-size:16px;min-width:0;scroll-margin:18vh 0}
+.page,form,nav>*{min-width:0}h1,h2,button,small{overflow-wrap:anywhere}
+.tools{justify-content:flex-start;gap:6px}.focus .tools{position:sticky;top:env(safe-area-inset-top);background:inherit;z-index:2}.page,main{background:inherit}
+@media(max-width:680px){
+header{display:grid;grid-template-columns:1fr auto;padding:12px 0;gap:8px;margin-bottom:22px}header span,header small{display:none}header button{padding:6px;font-size:14px}#mode{grid-column:2;grid-row:1}#paceBtn{grid-row:2}
+h1{font-size:28px;line-height:1.45}h2{font-size:23px;line-height:1.5}
+section,dialog{padding:16px}.tools{display:grid;grid-template-columns:repeat(5,1fr);gap:4px}.tools button{font-size:14px;padding:4px 1px;line-height:1.3}
+article.novel{margin:18px 0;line-height:1.85}.sheetHeading h2{font-size:18px;line-height:1.35}.sheetHeading small{font-size:12px}#opts button{width:100%;padding:12px}
+#range nav{display:grid;grid-template-columns:1fr 1fr}#act nav small{flex:1}#act nav span{display:none}
+#newbook>.go,#preview .go{width:100%}main{margin-bottom:26px}
+}
+@media(max-height:480px){.focus .tools{position:static}header{padding:6px 0;margin-bottom:12px}}
+.tools,.focus .tools{position:sticky;top:env(safe-area-inset-top,0px);padding:7px 0;z-index:4;background:#f7f5ee;border-bottom:1px solid #d7dbd4}.night .tools{background:#1c2425;border-color:#465455}
+.tools .returnList,.night .tools .returnList{background:#215447;color:white;padding:6px 12px;font-weight:600;margin-right:auto}
+@media(max-width:680px){.tools{grid-template-columns:auto repeat(4,minmax(0,1fr))}.tools .returnList{padding:5px 7px;font-size:14px}}
+@media(max-width:340px){.tools{grid-template-columns:repeat(4,1fr)}.tools .returnList{grid-column:1/-1;width:100%}}
+@media(min-width:760px){.grid.picks{grid-template-columns:repeat(2,minmax(0,1fr))}.picks section{display:flex;flex-direction:column;padding:20px}.picks button{margin-top:auto}}
+@media(max-width:759px){.grid.picks{grid-template-columns:1fr;gap:12px}.picks section{padding:14px 16px}.picks h2,.picks p{margin:4px 0 10px}.picks p{font-size:15px;line-height:1.6}}
+body.reading header,body.reading footer{display:none}
+.reading .page{padding-top:18px;margin-top:0}
+.reading .page>small:first-of-type,.reading .page>h1,.reading .page>h2{display:block;padding-right:49px}
+#moreRead{position:fixed;z-index:5;right:max(6px,env(safe-area-inset-right));top:calc(8px + env(safe-area-inset-top));border-radius:50%;font:bold 23px/1 system-ui;width:44px;height:44px;padding:0;opacity:.87;box-shadow:0 2px 10px #0001}
+@media(max-width:820px){.reading .page>article.novel{padding-right:6px}#moreRead{opacity:.74}}
+#drawer{position:fixed;inset:0 0 0 auto;margin:0;width:min(88vw,390px);height:100%;max-height:100%;border-radius:16px 0 0 16px;padding:calc(20px + env(safe-area-inset-top)) max(18px,env(safe-area-inset-right)) calc(22px + env(safe-area-inset-bottom)) 18px;background:#f7f5ee}
+.night #drawer{background:#1c2425}
+#drawer[open]{animation:slideIn .19s ease-out}
+#drawer>button{width:100%;text-align:left;margin:5px 0}
+#drawer nav{gap:6px;margin:10px 0}
+#drawer nav button{flex:auto}
+#drawer details{border-top:1px solid #8884;padding-top:12px}
+#drawer summary{font-weight:600}
+body:has(dialog[open]){overflow:hidden}
+#ink{position:fixed;z-index:25;bottom:calc(22px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);background:#214d42;color:#fffdf7;white-space:nowrap;box-shadow:0 4px 22px #0002;padding:12px 21px;border-radius:28px;pointer-events:none}
+#ink span{display:inline-block;background:currentColor;width:5px;height:5px;margin-left:6px;border-radius:50%;animation:ink 1.2s infinite ease-in-out}
+#ink span:nth-child(2){animation-delay:.15s}#ink span:nth-child(3){animation-delay:.3s}
+@keyframes ink{0%,65%,100%{transform:translateY(0);opacity:.4}30%{transform:translateY(-5px);opacity:1}}
+@keyframes slideIn{from{transform:translateX(100%)}}
+@keyframes newPage{from{opacity:0;transform:translateY(6px)}}
+.fresh{animation:newPage .45s ease-out}
+@media(prefers-reduced-motion:reduce){#drawer[open],#ink span,.fresh{animation:none}}
+#moreRead{transition:opacity .18s}
+#moreRead.quiet:not(:focus-visible){opacity:0;pointer-events:none}
+@media(prefers-reduced-motion:reduce){#moreRead{transition:none}}
+.tagBox{margin:16px 0 24px}.chips{display:flex;flex-wrap:wrap;gap:7px;margin:8px 0 12px}.chips button{border-radius:22px;font-size:14px;min-height:38px;padding:5px 13px}.chips button[aria-pressed=true]{background:#20594a;color:white;border-color:#20594a}.night .chips button[aria-pressed=true]{background:#96d6bf;color:#102e27}.tagBox nav input{flex:1;width:auto;min-width:0;margin:0}.tagBox summary{min-height:36px}.tagBox output{display:block;color:#b75135}.tagLine{display:block;margin:6px 0 12px;overflow-wrap:anywhere}
+button.removeWorld{margin-left:auto;color:#a13026;background:transparent;border-color:transparent}
+.night button.removeWorld{color:#ffa99d}
+#deleteDialog p{overflow-wrap:anywhere}
+#deleteDialog nav{justify-content:flex-end}
+#deleteDialog #confirmDelete{background:#a13026;color:white;border-color:#a13026}
+#opts[hidden],#pages[hidden],#act[hidden]{display:none!important}
+.readPrefs label{display:flex;align-items:center;gap:10px;min-height:48px;font-weight:600}
+.readPrefs input{width:21px;height:21px;margin:0;accent-color:#34745e}
+.readPrefs small{display:block;line-height:1.6;margin-bottom:12px}
+:is(#paper,.sheetCopy).paged{column-width:auto;column-count:1;column-gap:24px;column-fill:auto;overflow:hidden;height:calc(100vh - 245px);height:calc(100dvh - 245px - env(safe-area-inset-top) - env(safe-area-inset-bottom));min-height:calc(var(--size)*6);touch-action:pan-y pinch-zoom;widows:1;orphans:1;margin:14px 0}
+:is(#paper,.sheetCopy).paged p{widows:1;orphans:1}
+#pages{justify-content:space-between;margin-bottom:14px}#pages button{min-width:82px}
+#readError{display:block;color:#bf6045}
+body.reading{background:var(--sheet);color:var(--print)}
+html:has(.reading){background:var(--sheet,#f7f5ee)}
+.reading .page>small,.reading .page>b,.reading #pages small{color:var(--print)}
+#drawer{color:#26372e}body.night #drawer{color:#e0d7c4}
+.readPrefs input[type=range]{flex:1}#palette{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+#palette button{font-size:13px;padding:4px 1px}
+#palette button:before{content:"";display:block;width:26px;height:26px;border-radius:50%;background:var(--swatch);margin:3px auto;border:1px solid #8886}
+#palette button[aria-pressed=true]{outline:2px solid #729b85}
+.readPrefs #paperColor{width:72px;height:38px;padding:2px}
+.sheetFX{position:fixed;overflow:hidden;z-index:4;pointer-events:none;isolation:isolate}
+.sheetFX>div,.sheetFX .sheetCopy{position:absolute;inset:0;margin:0!important;width:100%;height:100%!important;min-height:0!important;transform-origin:0 0;animation:none!important}
+.sheetFX>div{background:var(--sheet);overflow:hidden}
+.sheetFX .reverse .sheetCopy{opacity:.11}
+.sheetFX .reverse{box-shadow:0 5px 18px #0005}
+.sheetFX .crease{background:transparent}
+.meterRow{display:grid;grid-template-columns:1.6fr 1fr 1fr 40px;gap:5px;align-items:center;margin-bottom:8px}.meterRow input,.meterRow button{margin:0;padding:8px 5px}#giftText[hidden],#meterBox[hidden]{display:none}#meterBox{margin-bottom:18px}
+.hits button{display:block;text-align:left;width:100%;margin:6px 0}#readError p{max-height:35vh;overflow:auto}#mark{flex:1}#latest[hidden]{display:none}</style>
+<header><strong><i>拾</i> 页</strong><small>文字冒险</small><span></span><button id="paceBtn" onclick="editPace()">叙事设置</button><button onclick="worldList()">世界列表</button><button id="mode" onclick="$('settings').showModal()">只读 · 连接 AI</button></header>
+<dialog id="paceDialog"><form id="paceForm"><h2>叙事设置</h2>
+<label>每回合 AI 正文<select id="size"><option value="80">短篇幅　80–150 字</option><option value="200">适中　200–350 字</option><option value="400">长篇幅　400–600 字</option><option value="0">自定义范围</option></select></label>
+<div id="range" hidden><nav><label>最少字数<input id="low" type="number" min="50" max="950" required></label><label>最多字数<input id="high" type="number" min="100" max="1000" required></label></nav><small>50–1000 字，上下限至少相差 50 字。</small></div>
+<label>什么时候交给我选择？<select id="rhythm"><option>每个动作后</option><option>一个小场景后</option><option>关键节点前</option></select></label>
+<label>意外转折<select id="twists"><option>平静日常</option><option>偶尔出现（推荐）</option><option>多些变化</option></select></label><p id="hint"></p><small>所有世界从下一次 AI 续写起生效。字数含标点，不含系统提示与选项。下限为目标，上限会截断。长文会消耗更多 Token。</small><nav style="margin-top:18px"><button type="button" onclick="$('paceDialog').close()">取消</button><span></span><button class="go">保存设置</button></nav></form></dialog>
+<div id="ink" role="status" hidden></div><dialog id="deleteDialog" aria-labelledby="deleteTitle" aria-describedby="deleteInfo"><h2 id="deleteTitle">删除这个世界？</h2><p id="deleteInfo"></p><nav><button autofocus onclick="$('deleteDialog').close()">取消</button><button id="confirmDelete">确认删除</button></nav></dialog><main id="app"></main><footer>存档仅保存在当前应用或浏览器。换设备、清理数据或卸载前，请先导出。</footer>
+<dialog id="settings"><h2>连接 DeepSeek</h2><p>开启后，每次行动会把本世界的规则、角色、当前场景、相关记忆和输入发给 DeepSeek，按账户用量计费。密钥只留在本页内存中，刷新即清除。请在个人设备使用。</p><input type="password" id="apiKey" placeholder="粘贴 API Key" autocomplete="off"><nav><button onclick="$('settings').close()">取消</button><button onclick="connect('')">关闭 AI</button><button class="go" onclick="testKey()">测试并开启</button></nav><p id="notice">测试会发出一次短请求。</p></dialog>
+<script>
+const $=id=>document.getElementById(id),esc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const paceKey='reading_pace_v1',rhythms=['只描写本次动作的直接反馈，下一步由我决定。','写完当前小场景，出现新的行动机会就停下。','可略过赶路、等待等琐事，推进到下一个重要决定之前停下。']
+let pace=JSON.parse(localStorage.getItem(paceKey)||'null')||{lo:200,hi:350,r:1}
+function paceLabel(){$('paceBtn').textContent='叙事设置 · '+pace.lo+'–'+pace.hi+' 字'}
+function rangeChanged(){
+let lo=+$('size').value
+$('range').hidden=!!lo
+if(lo){$('low').value=lo;$('high').value=({80:150,200:350,400:600})[lo]}
+$('high').setCustomValidity('')
+}
+function rhythmChanged(){$('hint').textContent=rhythms[$('rhythm').selectedIndex]+' 遇到重大抉择时，始终由你决定。'}
+function editPace(){
+$('low').value=pace.lo;$('high').value=pace.hi
+$('size').value=String(({80:150,200:350,400:600})[pace.lo]===pace.hi?pace.lo:0)
+$('twists').selectedIndex=pace.twists??1;$('rhythm').selectedIndex=pace.r;rangeChanged();rhythmChanged();$('paceDialog').showModal()
+}
+$('size').onchange=rangeChanged;$('rhythm').onchange=rhythmChanged
+$('low').oninput=$('high').oninput=()=>$('high').setCustomValidity('')
+$('paceForm').onsubmit=ev=>{
+ev.preventDefault()
+let lo=+$('low').value,hi=+$('high').value
+if(hi-lo<50){$('high').setCustomValidity('最多字数须比最少字数多至少 50 字');$('high').reportValidity();return}
+pace={lo,hi,twists:$('twists').selectedIndex,r:$('rhythm').selectedIndex};localStorage.setItem(paceKey,JSON.stringify(pace));paceLabel();$('paceDialog').close()
+}
+paceLabel()
+function limitText(s,max){
+let chars=Array.from(s.trim())
+if(chars.length<=max)return s.trim()
+let part=chars.slice(0,max).join(''),ends=[...part.matchAll(/[。！？…][”」』]?/gu)]
+if(ends.length){let last=ends.at(-1);return part.slice(0,last.index+last[0].length)}
+return chars.slice(0,max-1).join('')+'…'
+}
+const humorLabels=['不玩梗','偶尔点缀','轻松有梗','高频整活']
+const openings=[
+['刚穿越就领到一亩荒田。七天后交租，宗门要的却是三株十年灵草。','上辈子催你出成果的导师，至少还给了三年。','“我们青崖宗最讲公平。”周管事说，“往年这块田，一个人也没考过。”','把灵露滴在自己的青芝上','请沈禾先把灵草拿进来','问清她为什么愿意拿两株换一株'],
+['全球穿越，每人一条船。你的第一位乘客是妹妹，第二位正隔着海面开价。','【恭喜船长解锁双人套房。】\n林夏看了一眼脚底的海水。\n“哥，套房挺好，下次能不能要个干湿分离的？”','【新手提示：如对船型不满意，可自行造船。】','靠近翻船，先问清对方的情况','把缆绳抛给落水者','先去追顺流漂走的淡水桶'],
+['你替失踪的哥哥上了一趟夜班。第一位来客，拿着你明天才会签发的死亡证明。','柜台边贴着一张招聘启事：包吃住，夜班补贴另算。\n最后一行被人用红笔改成了“包住，吃看个人”。','交接簿第一页只有一句忠告：“试用期到天亮，转正率至今为零。”','隔着柜台核对证明上的笔迹','问许宁昨晚是谁替她办的入住','接听来自空房间的电话'],
+['游戏停服前三分钟，你攒了三年的铜币突然能提现了。第一笔钱，留给自己，还是帮妈妈保住早餐摊？','客服的自动回复终于换了。以前是“亲，建议您重启试试”，现在是“亲，建议您先坐稳”。','底下还有一行小字：本系统不提供辞职建议。','提现 1000 铜币，试试真假','花 200 铜币跑一趟新手商路','花 60 元给妈妈交摊位费']]
+function intro(i,level=1){return templates[i][4].replace('◆',[level?openings[i][1]:'',level>=2?openings[i][2]:''].filter(Boolean).join('\n')).replace(/\n{2,}/g,'\n')}
+function humor(level,n=0){
+let limit=level===3?2:level===2?1:level===1&&n%3===0?1:0
+return (limit?'本段至多'+limit+'处自然笑点，可不用。用人物反差、回扣或短吐槽，别堆网络词，不重复旧梗。':'本段不玩梗。')+'对白要有个人口吻，用具体动作代替说教。危险、悲痛和重要抉择时收住玩笑，不破坏时代和人物。'}
+const templates=[
+['长生从一亩荒田开始','穿越修仙 · 灵田养成','青崖宗废药园','你带着现代农学研究生的记忆穿越成青崖宗杂役陆青，五灵根，尚未引气入体。农学经验可用于试验，不能取代修行。月底上交三株十年青芝才可保住药园。旧铜壶每次月圆只凝一滴灵露，能给一株活草增加十年药龄，不能直接提升修为。','“陆青，七天后交三株十年青芝。少一株，卷铺盖下山。”\n周管事把地契塞进你手里，顺脚踹倒了半扇篱笆。\n“这也归你修。”\n三天前，你还在农学院的温室里给最后一组麦苗测根长。一道白光过后，手里的游标卡尺变成了锄头，胸口多了块刻着「杂役」的木牌。\n从这具身体留下的记忆看，眼前这三棵刚冒头的青芝，就是你的全部家当。\n◆\n月上枝头，原主母亲留下的铜壶里忽然响了一声。壶嘴挂着一滴碧水，壶底浮出八个小字。\n「一滴十载，满月一回。」\n篱笆外传来一阵急促的脚步声。隔壁的沈禾抱着一盆只剩半片叶子的草，摸出两只封好的玉匣。\n“你昨天说，根没死就有救。这话还算数吗？救活它，这两株十年青芝都给你。”','盆底刻着内门药堂的封印。','废井下的旧药册记载着青芝分株的条件。','沈禾','山下坊市'],
+['全民大航海，开局一条漏水船','全民求生 · 海岛经营','无名海域','全球人类被卷入群岛海域，同行家人共用一艘船。每日清晨海图更新风向，日落后暗礁隐没。靠打捞、交易和登岛收集材料，修船、扩舱、建淡水收集器。系统只鉴定和合成，不免费补给。初始两人、一条渗水木船、一块修补板、十米缆绳、两瓶水。记录消耗、天气和同行者，海水不可直饮。','你被妹妹一拖鞋拍醒了。\n“林安！别睡了，咱家进海了！”\n昨晚是父亲的忌日。你从修船厂回来，陪林夏翻出父亲留下的航海图。她刚把指尖按在一座没标名字的小岛上，窗外就响起了汽笛。\n现在，客厅没了。你俩坐在一条不到四米长的木船里，沙发垫还漂在三米外。\n【全民航海第一日。距日落：六小时。】\n◆\n船底的接缝正在往里渗水。以你在船厂干了五年的经验，那块备用木板刚够补一次。\n林夏突然拉住你。左边，一名穿橙色救生衣的女人趴在翻扣的渔船上，朝你们扬起一张海图。\n“拉我一把！我叫唐榆，知道哪儿有淡水！”\n右边，一只标着「饮用水」的蓝桶正被洋流带走。两边越漂越远。\n女人手里那张图的右下角，印着父亲修船铺的旧章。','蓝桶的编号与父亲旧海图上的一串数字相同。','旧章边缘缺了一角，和家中那枚印章的缺口一致。','林夏','白帆岛'],
+['第十三位住客','悬疑无限流 · 规则推理','归途旅馆前台','顾言为寻找失踪的哥哥接下夜班，被卷入循环副本。每个副本有固定、可验证的规则。广播只说真话，纸面记录可能造假。首个副本有十二间客房、十三名住客，值班员不计入住客。须在天亮前找出没有房间的住客。危险须有预兆，通关可带走一件编号物品，在中转站寻找哥哥的踪迹。','哥哥失踪第九十天，你收到了他寄来的工牌。\n背面贴着一张便利贴。字迹潦草，最后一个字几乎划破了纸。\n“小言，替我上一晚班。天亮之前，别让他们知道我有弟弟。”\n你照着地址找到那家早被拆掉的旅馆时，街对面还是新修的地铁站。等你推门进去，身后只剩一堵墙。\n◆\n零点整，喇叭响了。\n“欢迎进入第一站，归途旅馆。今晚有十三名住客，十二间客房。请值班员在天亮前找出没有房间的那一位。”\n第一位客人把一张死亡证明推过来。\n死者是她自己，许宁。经办人签的是你的名字，顾言。日期是明天。\n“昨晚你哥看完这张纸，就把十二号房的钥匙吞了。”\n钥匙柜里，十二号的挂钩空着。柜台上的电话突然响了，来电显示正是那间还没办过入住的空房。\n许宁往后退了一步。\n“这回，你打算怎么接？”','证明背面有一行被擦去的退房时间。','电话线另一端连着大堂里的公用电话。','许宁','旅馆值班室'],
+['游戏停服前，我的铜币能提现了','都市系统 · 财富经营','老街出租屋','现代都市。只有周远能在停服后进入旧游戏的私人商路。故事内每100铜币可兑换1元现金，只能整百兑换，不可逆。每次完成新手商路先付200铜币，结算350铜币，净赚150铜币并增加1点商誉；商誉达到5解锁新路线。现金支出与铜币分开记，余额不足不能交易，摊位费只缴一次。通过时间分配、家人关系与经营选择推动故事。','凌晨十一点五十七分，陪你熬过三年夜班的《小城商路》还剩三分钟就要停服了。\n你叫周远，白天给人修手机，晚上在游戏里赶着一辆破驴车送货。刚交完房租，卡里只剩八十块。游戏里倒是还剩三千铜币，商誉零，连头驴都卖不掉。\n手机一震，老妈许兰发来一条语音。\n“小远，明早帮妈把摊位费交一下，六十。钱我夹在你那件蓝外套里了。”\n那件外套，上个月就寄回了老家。\n屏幕忽然亮了。\n【私人商路已开通，停服后仍可进入。每一百铜币可兑换一元，确认后不可撤回。】\n◆\n屏幕另一边，老车夫正敲着车辕催你出发。新手商路，押货两百，送到手三百五，另涨一点商誉。\n墙上的钟跳到了十一点五十八分。','蓝外套的快递签收人是许兰的老搭档。','老车夫的账册上画着老街早餐摊的招牌。','许兰','老街早餐摊']]
+const shelf=new Map(), prefix='shiye_web3_',uid=()=>crypto.randomUUID(),app=$('app')
+let db,writingIds=new Set()
+function read(id){let w=shelf.get(id);return w?.log?{...w,known:w.known.slice(),log:w.log.slice()}:null}
+function finished(tx){return new Promise((ok,no)=>{tx.oncomplete=ok;tx.onabort=()=>no(tx.error||Error('存档已在其他页面更新，请刷新'))})}
+function resultOf(r){return new Promise((yes,no)=>{r.onsuccess=()=>yes(r.result);r.onerror=()=>no(r.error)})}
+function range(id){return IDBKeyRange.bound([id,0],[id,Number.MAX_SAFE_INTEGER])}
+async function persist(w,changed=-1,initial=false){
+let {log,...meta}=w
+meta.lastText=log.at(-1)?.story.slice(0,80);meta.closed=log.some(e=>e.dead===true);meta.schema=3;meta.count=log.length;meta.rev=uid()
+if(!db){if(w.rev&&localGet(prefix+w.id)?.rev!==w.rev)throw Error('存档冲突');localStorage.setItem(prefix+w.id,JSON.stringify({...meta,log}))}
+else{
+let tx=db.transaction(['worlds','events'],'readwrite'),done=finished(tx),worlds=tx.objectStore('worlds'),events=tx.objectStore('events')
+let r=worlds.get(w.id)
+r.onsuccess=()=>{
+let old=r.result
+if(old?initial||old.rev!==w.rev||old.count>log.length:!!w.rev){tx.abort();return}
+worlds.put(meta,w.id)
+for(let i=old?.count||0;i<log.length;i++)events.put(log[i],[w.id,i])
+if(changed>=0)events.put(log[changed],[w.id,changed])
+}
+await done}
+Object.assign(w,meta);shelf.set(w.id,{...meta,log})
+}
+async function save(w,changed=-1){
+if(!key||writingIds.has(w.id))return false
+writingIds.add(w.id)
+try{delete w.energy;delete w.finished;await persist(w,changed);return true}
+catch(e){alert(e.name==='QuotaExceededError'?'存储空间不足，请先备份。':'未能保存，请检查存储空间或刷新后重试。');return false}
+finally{writingIds.delete(w.id)}}
+async function loadWorld(id){
+let w=shelf.get(id)
+if(!w||w.log)return !!w
+try{let tx=db.transaction(['worlds','events']),[m,log]=await Promise.all([resultOf(tx.objectStore('worlds').get(id)),resultOf(tx.objectStore('events').getAll(range(id)))])
+if(!m||log.length!==m.count)throw Error()
+shelf.set(id,{...m,log});return true}catch{alert('存档读取失败，未覆盖原数据。请刷新重试。');return false}}
+async function openShelf(){
+app.textContent='正在打开本地书架…'
+let errors=0
+try{
+db=await new Promise((yes,no)=>{let r=indexedDB.open('shiye-web3',1)
+r.onupgradeneeded=()=>{for(let n of ['worlds','events'])r.result.createObjectStore(n)}
+r.onsuccess=()=>yes(r.result);r.onerror=()=>no(r.error);r.onblocked=()=>no(Error())})
+}catch{if(localStorage.getItem('shiye-web3-ready')){app.textContent='本地数据库暂时打不开。请关闭其他标签页，用原浏览器重新打开。';return}}
+if(db){
+let saved=await resultOf(db.transaction('worlds').objectStore('worlds').getAll())
+for(let m of saved)shelf.set(m.id,m)
+}
+for(let k of Object.keys(localStorage).filter(k=>k.startsWith(prefix))){
+try{
+let w=JSON.parse(localStorage.getItem(k))
+if(!w||k!==prefix+w.id||!Array.isArray(w.log)||!/^[a-f0-9-]{36}$/i.test(w.id))throw Error()
+if(!db){shelf.set(w.id,w);continue}
+if(!shelf.has(w.id)){delete w.rev;await persist(w,-1,true)}
+let tx=db.transaction(['worlds','events'])
+let [meta,log]=await Promise.all([resultOf(tx.objectStore('worlds').get(w.id)),resultOf(tx.objectStore('events').getAll(range(w.id)))])
+if(!meta||JSON.stringify(log)!==JSON.stringify(w.log)||Object.keys(w).some(p=>!['rev','schema','count','log'].includes(p)&&JSON.stringify(meta[p])!==JSON.stringify(w[p])))throw Error()
+localStorage.setItem('shiye-web3-ready','1');localStorage.removeItem(k)
+}catch{errors++}}
+if(db)localStorage.setItem('shiye-web3-ready','1')
+home()
+if(errors||!db)alert(errors?'有 '+errors+' 份旧数据未通过迁移校验，原数据已保留。':'当前浏览器不支持新数据库，暂用旧存储。请定期备份。')
+}
+async function erase(id,rev){
+if(db){
+let tx=db.transaction(['worlds','events'],'readwrite'),done=finished(tx),s=tx.objectStore('worlds'),r=s.get(id)
+r.onsuccess=()=>{if(!r.result||r.result.rev!==rev){tx.abort();return}
+s.delete(id);tx.objectStore('events').delete(range(id))}
+await done}
+if(!db&&localGet(prefix+id)?.rev!==rev)throw Error('存档已变动')
+localStorage.removeItem(prefix+id);localStorage.removeItem('usage'+id);shelf.delete(id)
+for(let k of ['pos','pending','input'])localStorage.removeItem(k+id)
+}
+
+const modelName='deepseek-flash'
+let key='',busy=false,arch=false
+function book(t){return {id:uid(),name:t[0],genre:t[1],place:t[2],rules:t[3],seed:t[4],hidden:t.slice(5,7),npc:t[7],dest:t[8],hero:'旅人',log:[],known:[],arch:false,date:Date.now(),trust:0}}
+function ended(w){return w.closed||w.log?.some(e=>e.dead===true)}
+function paragraphs(value){
+const paras=[]
+for(const raw of String(value??'').split(/\r\n?|\n/)){
+ const line=raw.trim()
+ if(!line)continue
+ let buf='',stack=[],count=0
+ const pairs={'“':'”','「':'」','『':'』','‘':'’'}
+ const flush=()=>{if(buf.trim())paras.push(buf.trim());buf='';count=0}
+ for(let i=0;i<line.length;i++){
+  const ch=line[i],next=line[i+1]||''
+  buf+=ch
+  if(pairs[ch]||(ch==='"'&&stack.at(-1)!=='"')){stack.push(pairs[ch]||'"');continue}
+  if(stack.length&&ch===stack.at(-1)){
+   stack.pop()
+   if(!stack.length&&(/[“「『"]/.test(next)||(/[。！？!?…]$/.test(buf.slice(0,-1))&&!/^[，。、：；！？…—,;:!?）]/.test(next)&&(!/^(?:他|她|我|那人|对方)?(?:低声|轻声|笑着|小声|缓缓)?(?:说|问|答|喊|道|喃喃)/.test(line.slice(i+1))||/^[^。！？]{1,12}：[“「『]/.test(line.slice(i+1))))))flush()
+   continue
+  }
+  if(stack.length||!/[。！？!?]/.test(ch)||/[。！？!?）】]/.test(next))continue
+  count++
+  const rest=line.slice(i+1).trimStart()
+  if(count>=2||buf.length>=28||buf.trim().length<=8||/^[“「『"]/.test(rest)||/^[^。！？!?“「『"]{0,22}[“「『"]/.test(rest))flush()
+ }
+ flush()
+}
+return paras
+}
+function novel(value){
+return '<article class="novel">'+paragraphs(value).map(t=>'<p>'+esc(t)+'</p>').join('')+'</article>'
+}
+let stacked=false
+function pushView(){
+try{history.pushState({shiye:true},'');stacked=true}catch{stacked=false}
+}
+function leaveView(){
+if(busy)return
+if(document.body.classList.contains('focus')){focusMode(false);return}
+if(stacked&&history.state?.shiye)history.back()
+else previousView()
+}
+function previousView(){
+if(busy){pushView();return}
+if($('preview')&&!$('preview').hidden){$('newbook').hidden=false;$('preview').hidden=true;scrollTo(0,0)}
+else home()
+}
+window.addEventListener('popstate',previousView)
+function focusMode(on){
+document.body.classList.toggle('focus',on)
+if(!on){
+if(document.fullscreenElement)document.exitFullscreen().catch(()=>{})
+else if(document.webkitFullscreenElement)document.webkitExitFullscreen()
+window.Shiye?.immersive(false)
+}
+let btn=$('fullBtn');if(btn)btn.textContent=on?'退出全屏':'全屏'
+}
+async function fullRead(){
+if(document.body.classList.contains('focus'))return focusMode(false)
+focusMode(true)
+try{
+if(window.Shiye)return window.Shiye.immersive(true)
+let root=document.documentElement,fn=root.requestFullscreen||root.webkitRequestFullscreen
+if(fn)return await fn.call(root)
+}catch{}
+$('fullBtn').textContent='退出专注'
+}
+for(let ev of ['fullscreenchange','webkitfullscreenchange'])document.addEventListener(ev,()=>{if(!document.fullscreenElement&&!document.webkitFullscreenElement)focusMode(false)})
+function worldList(){arch=false;home()}
+function writing(label){
+let el=$('ink');el.hidden=!label;el.innerHTML=label?label+'<span></span><span></span><span></span>':''
+}
+const papers=[['象牙','#f7f5ee'],['雪白','#ffffff'],['羊皮纸','#efdfbd'],['浅绿','#dae9d7'],['雾蓝','#dce8f3'],['淡粉','#fae4e7'],['烟灰','#d6d6d6'],['墨夜','#1c2425']]
+function mixPaper(){choosePaper('#'+[0,1,2].map(i=>Number($('rgb'+i).value).toString(16).padStart(2,'0')).join(''))}
+function choosePaper(c){
+if(!/^#[0-9a-f]{6}$/i.test(c))return
+localStorage.setItem('paperColor',c)
+document.body.classList.remove('night');localStorage.setItem('night','0')
+paintPaper()
+}
+function paintPaper(){
+let dark=document.body.classList.contains('night'),c=dark?'#1c2425':localStorage.getItem('paperColor')||'#f7f5ee'
+if(!/^#[0-9a-f]{6}$/i.test(c))c='#f7f5ee'
+let [r,g,b]=c.slice(1).match(/../g).map(n=>parseInt(n,16)/255).map(x=>x<=.04045?x/12.92:((x+.055)/1.055)**2.4)
+let light=.2126*r+.7152*g+.0722*b
+document.body.style.setProperty('--sheet',c);document.documentElement.style.setProperty('--sheet',c)
+document.body.style.setProperty('--print',light<.18?'#fff':light>.53?'#26372e':'#000')
+if($('paperColor')){
+$('paperColor').value=c;for(let i=0;i<3;i++)$('rgb'+i).value=parseInt(c.slice(1+i*2,3+i*2),16)
+$('nightBtn').textContent=dark?'日间':'夜读'
+for(let b of $('palette').children)b.setAttribute('aria-pressed',b.dataset.paper===c)
+}
+}
+function openReaderMenu(){
+paintPaper()
+let d=$('drawer')
+$('nightBtn').textContent=document.body.classList.contains('night')?'日间':'夜读'
+$('sizeNow').textContent=(localStorage.getItem('readSize')||21)+' px'
+d.showModal()
+}
+const readingPrefs=JSON.parse(localStorage.getItem('shiye_reading')||'{}')
+let leaf=0,chapter=0,swipe=null,resizeTimer,wheelAt=0
+function localPut(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch{return false}}
+function localGet(k){try{return JSON.parse(localStorage.getItem(k))}catch{return null}}
+function clockText(minutes=0){
+let day=Math.floor(minutes/1440)+1
+return '第 '+day+' 天 · '+['凌晨','清晨','上午','中午','下午','傍晚','夜里'][[5,8,11,14,17,20,25].findIndex(t=>(minutes%1440)/60<t)]}
+function chapters(w){
+let out=[{i:0,title:w.name}],len=w.seed.length
+w.log.forEach((e,j)=>{if(len>=2800||len>=1800&&e.title){out.push({i:j+1,title:clean(e.title,22)||e.story.split(/[。！？\n]/)[0].slice(0,14)||'续篇'});len=0}len+=e.story.length})
+return out}
+function rememberPos(){
+let a=$('paper'),id=app.dataset.id
+if(!id||!a||!a.isConnected)return
+localPut('pos'+id,{chapter,leaf,y:scrollY,pages:!!readingPrefs.pages})
+}
+window.addEventListener('pagehide',rememberPos)
+let scrollTimer
+window.addEventListener('scroll',()=>{clearTimeout(scrollTimer);scrollTimer=setTimeout(rememberPos,180)},{passive:true})
+function goPart(i,l=0,y=0){
+let w=read(app.dataset.id),a=$('paper')
+if(!a||!w||!Number.isInteger(i)||i<0||i>w.log.length)return
+$('drawer').close()
+chapter=i;leaf=l
+let event=i?w.log[i-1]:null,body=i?event.story:w.seed
+let title='<header class="sheetHeading"><small>'+esc(w.place)+'　·　第 '+(i+1)+' 页</small><h2>'+esc(w.name)+'</h2>'+(event?'<b>› '+esc(event.action)+'</b>':'')+'</header>'
+a.innerHTML=title+paragraphs(body).map(p=>'<p>'+esc(p)+'</p>').join('')
+let mark=$('mark')
+let parts=chapters(w),idx=parts.findLastIndex?parts.findLastIndex(p=>p.i<=i):parts.filter(p=>p.i<=i).length-1
+mark.textContent='第 '+(idx+1)+' 章 · '+parts[idx].title+(i<w.log.length?' · 回看中':'')
+$('latest').hidden=i===w.log.length
+applyReading();scrollTo(0,y);rememberPos()
+}
+function readingExtras(w){
+let d=$('drawer'),box=document.createElement('details'),parts=chapters(w)
+box.innerHTML='<summary>目录、搜索与前情提要</summary><p>'+esc(w.log.slice(-3).map(e=>e.memo).join('\n')||w.seed.slice(0,100))+'</p><button id="tail">回到最新剧情</button><input type="search" placeholder="搜索正文、人物或行动" aria-label="搜索故事"><div class="hits"></div>'
+d.insertBefore(box,d.querySelector('.readPrefs'))
+$('tail').onclick=()=>goPart(w.log.length)
+let input=box.querySelector('input'),out=box.querySelector('.hits')
+function list(){
+let q=input.value.trim(),items=parts
+if(q){
+items=[]
+for(let j=w.log.length;j>=0&&items.length<60;j--){
+let e=w.log[j-1],s=j?e.action+' '+e.story:w.seed,idx=s.indexOf(q)
+if(idx>=0)items.push({i:j,title:s.slice(Math.max(0,idx-10),idx+35)})}}
+out.innerHTML=items.map((p,n)=>'<button data-i="'+p.i+'">'+(q?'第 '+(p.i+1)+' 段':'第 '+(n+1)+' 章')+'　'+esc(p.title)+'</button>').join('')||(q?'没有找到相关内容':'')}
+box.ontoggle=()=>{if(box.open)list()}
+input.oninput=list
+out.onclick=e=>{if(e.target.dataset.i)goPart(Number(e.target.dataset.i))}
+$('latest').onclick=()=>goPart(w.log.length)
+let pos=localGet('pos'+w.id)
+if(pos&&pos.chapter<=w.log.length)goPart(pos.chapter,pos.pages===!!readingPrefs.pages?pos.leaf:0,pos.y)
+else goPart(w.log.length)
+let info=document.createElement('details'),u=w.log.reduce((t,e)=>t+(e.tokens||0),0)
+let stats=localGet('usage'+w.id)||{}
+info.innerHTML='<summary>阅读与用量</summary><label>字体<select id="typeface"><option value="serif">宋体 / 衬线</option><option value="sans-serif">系统黑体</option><option value="KaiTi,STKaiti,serif">楷体</option></select></label><label>行距<select id="leading"><option>1.65</option><option>1.95</option><option>2.25</option></select></label><small>已保存剧情 '+u+' tokens。自本次升级后的续写请求 '+(stats.calls||0)+' 次，输入 '+(stats.input||0)+'，输出 '+(stats.output||0)+'，未完成 '+(stats.fail||0)+' 次。仅统计接口返回的用量。</small>'
+d.append(info)
+for(let [id,def] of [['typeface','serif'],['leading','1.95']]){
+let el=$(id);el.value=localStorage.getItem(id)||def
+el.onchange=()=>{localStorage.setItem(id,el.value);applyReading()}}
+if($('act')){
+$('action').value=localGet('input'+w.id)||''
+$('action').oninput=()=>localPut('input'+w.id,$('action').value)
+let pending=localGet('pending'+w.id)
+if(pending?.rev===w.rev)recovery(w,pending)
+}}
+function recovery(w,p){
+let b=$('readError')
+b.innerHTML='<details open><summary>本轮尚未保存 · 查看草稿</summary><p>'+esc(p.story||'暂无正文')+'</p></details>'
+if(p.event){
+let btn=document.createElement('button');btn.textContent='重新保存（不调用 AI）'
+btn.onclick=async()=>{let current=read(w.id);if(!current||p.rev!==current.rev||busy)return
+btn.disabled=true
+let next={...current,...p.patch,log:[...current.log,p.event]};ledger(next)
+if(await save(next)){clearTurn(w.id);play(w.id)}else btn.disabled=false}
+b.append(btn)}
+let discard=document.createElement('button');discard.textContent='放弃草稿，保留输入'
+discard.onclick=()=>{localStorage.removeItem('pending'+w.id);b.replaceChildren()}
+b.append(discard)}
+function clearTurn(id){for(let k of ['pos','pending','input'])localStorage.removeItem(k+id)}
+
+function pageCount(){
+let a=$('paper')
+return !a||!a.clientWidth?1:Math.max(1,Math.round((a.scrollWidth+24)/(a.clientWidth+24)))
+}
+function autoAllowed(){
+let w=shelf.get(app.dataset.id)
+return !!(readingPrefs.auto&&w&&(!w.log.length?readingPrefs.all:!w.log.at(-1).decision||readingPrefs.all))}
+function applyReading(){
+let a=$('paper')
+if(!a)return
+a.style.fontFamily=localStorage.getItem('typeface')||'serif';a.style.lineHeight=localStorage.getItem('leading')||'1.95'
+let paged=!!readingPrefs.pages,auto=autoAllowed()
+a.classList.toggle('paged',paged)
+let count=paged?pageCount():1
+leaf=Math.max(0,Math.min(count-1,leaf))
+a.scrollTo({left:leaf*(a.clientWidth+24),behavior:'auto'})
+let past=chapter<Number(a.dataset.last),end=!past&&leaf===count-1
+$('pages').hidden=!paged&&!past&&!auto&&chapter===0
+$('pages').querySelector('small').textContent=(past?'回看 · ':'')+(paged?(leaf+1)+' / '+count:'')
+$('prevLeaf').disabled=!leaf&&!chapter
+$('nextLeaf').hidden=end&&(!auto||!$('act'))
+$('nextLeaf').textContent=end?'续写下一段':paged?'下一页':'下一段'
+$('prevLeaf').textContent=paged?'上一页':'上一段'
+if($('act')){
+$('opts').hidden=!end||auto||!!readingPrefs.hide&&!readingPrefs.auto
+$('act').hidden=!end||auto
+for(let b of app.querySelectorAll('.page > b'))b.hidden=auto||past||!!readingPrefs.hide||(!end&&b.textContent.includes("关键选择"))
+}
+}
+function foldPage(dir){
+let a=$('paper')
+if(!readingPrefs.pages||!a||matchMedia('(prefers-reduced-motion: reduce)').matches)return
+document.querySelector('.sheetFX')?.remove()
+let rect=a.getBoundingClientRect(),w=rect.width,h=rect.height
+if(!w||!h)return
+let fx=document.createElement('div')
+fx.className='sheetFX';fx.setAttribute('aria-hidden','true')
+Object.assign(fx.style,{left:rect.left+'px',top:rect.top+'px',width:w+'px',height:h+'px'})
+let front=document.createElement('div'),back=document.createElement('div'),shade=document.createElement('div')
+back.className='reverse';shade.className='crease'
+fx.append(front,back,shade);document.body.append(fx)
+for(let side of [front,back]){
+let copy=a.cloneNode(true);copy.removeAttribute('id');copy.className='novel sheetCopy paged'
+side.append(copy);copy.scrollLeft=a.scrollLeft
+}
+let start=performance.now()
+function frame(now){
+let t=Math.min(1,(now-start)/485)
+if(t>=1||!fx.isConnected||!document.body.classList.contains('reading')){fx.remove();return}
+let p=t*t*(3-2*t),bend=Math.sin(p*Math.PI),k=.18*w/h*bend*dir
+let c=(dir>0?1-p:p)*w+k*h*.5,base=c-k*h
+let poly=dir>0?'0 0, '+c+'px 0, '+base+'px 100%, 0 100%':c+'px 0,100% 0,100% 100%,'+base+'px 100%'
+front.style.clipPath='polygon('+poly+')'
+// Reflect the turned paper across x + k*y = c.
+let d=2/(1+k*k)
+back.style.transform='matrix('+[1-d,-k*d,-k*d,1-k*k*d,c*d,k*c*d].join(',')+')'
+back.style.clipPath=dir>0?'polygon('+c+'px 0,100% 0,100% 100%,'+base+'px 100%)':'polygon(0 0,'+c+'px 0,'+base+'px 100%,0 100%)'
+let angle=90+Math.atan(k)*180/Math.PI,center=(c-k*h/2+Math.max(0,k*h))/Math.sqrt(1+k*k)
+let colors=['#0000 -86','#0002 -46','#fff6 -20','#0004 -2','#0005 0','#0000 34']
+if(dir<0)colors.reverse()
+shade.style.background='linear-gradient('+angle+'deg,'+colors.map(stop=>{let [v,n]=stop.split(' ');return v+' '+(center+dir*Number(n)*bend)+'px'}).join(',')+')'
+shade.style.opacity=bend
+requestAnimationFrame(frame)
+}
+frame(start)
+}
+function flip(dir){
+let a=$('paper')
+if(!a||busy||document.hidden||document.querySelector('dialog[open]'))return
+let count=readingPrefs.pages?pageCount():1
+if(leaf+dir>=0&&leaf+dir<count){
+foldPage(dir);leaf+=dir
+applyReading();rememberPos()
+
+return
+}
+let id=app.dataset.id,w=read(id)
+if(!w||w.log.length!==Number(a.dataset.last))return
+if(chapter+dir>=0&&chapter+dir<=w.log.length){
+foldPage(dir);goPart(chapter+dir,dir<0&&readingPrefs.pages?999999:0);return
+}
+if(dir>0&&autoAllowed()&&key&&$('act')&&!ended(w)){
+let choices=[...$('opts').querySelectorAll('button')].map(b=>b.textContent).slice(0,w.log.at(-1)?.choices?.length||3)
+if(choices.length)turn(id,choices[w.log.at(-1)?.pick]||choices[0])
+}
+}
+function setupPaper(w){
+installStatus(w)
+let a=app.querySelector('.page > article')
+if(!a)return
+a.id='paper';chapter=w.log.length;leaf=0;a.dataset.last=chapter
+a.insertAdjacentHTML('beforebegin','<nav><small id="mark"></small><button id="latest" hidden>回到最新剧情</button></nav>')
+a.insertAdjacentHTML('afterend','<nav id="pages"><button id="prevLeaf" onclick="flip(-1)">上一页</button><small></small><button id="nextLeaf" onclick="flip(1)">下一页</button></nav><small id="readError" role="status"></small>')
+for(let k of ['pages','hide','auto','all']){
+let box=$('pref_'+k)
+box.checked=!!readingPrefs[k]
+box.onchange=()=>{
+readingPrefs[k]=box.checked
+localStorage.setItem('shiye_reading',JSON.stringify(readingPrefs))
+
+if(k==='pages')leaf=0
+$('pref_hide').disabled=!!readingPrefs.auto;$('pref_all').disabled=!readingPrefs.auto
+applyReading()
+}
+}
+$('pref_hide').disabled=!!readingPrefs.auto;$('pref_all').disabled=!readingPrefs.auto
+a.addEventListener('click',e=>{
+if(readingPrefs.pages&&!String(window.getSelection())&&Date.now()-wheelAt>350)flip(e.clientX<a.getBoundingClientRect().left+a.clientWidth*.35?-1:1)
+})
+readingExtras(w)
+}
+function atEnd(){return scrollY+innerHeight>=document.documentElement.scrollHeight-6}
+function canFlip(e){return $('paper')&&!busy&&!document.querySelector('dialog[open]')&&!e.target.closest('input,textarea,button,dialog,select')}
+window.addEventListener('touchstart',e=>{
+swipe=null
+if(e.touches.length===1&&canFlip(e))swipe={x:e.touches[0].clientX,y:e.touches[0].clientY,end:atEnd(),top:scrollY<5}
+},{passive:true})
+window.addEventListener('touchcancel',()=>swipe=null)
+window.addEventListener('touchend',e=>{
+let s=swipe;swipe=null
+if(!s||!canFlip(e)||e.touches.length)return
+let dx=s.x-e.changedTouches[0].clientX,dy=s.y-e.changedTouches[0].clientY
+if(readingPrefs.pages&&Math.abs(dx)>48&&Math.abs(dx)>Math.abs(dy)*1.3){wheelAt=Date.now();flip(Math.sign(dx))}
+else if(dy>60&&s.end&&atEnd()&&(readingPrefs.auto||readingPrefs.pages)){wheelAt=Date.now();flip(1)}
+else if(dy< -60&&s.top&&readingPrefs.pages)flip(-1)
+},{passive:true})
+window.addEventListener('wheel',e=>{
+let now=Date.now(),idle=now-wheelAt;wheelAt=now
+if(idle>300&&canFlip(e)&&e.deltaY>0&&atEnd()&&(readingPrefs.auto||readingPrefs.pages))flip(1)
+},{passive:true})
+window.addEventListener('resize',()=>{clearTimeout(resizeTimer);resizeTimer=setTimeout(applyReading,130)})
+function readingTools(){
+document.body.classList.add('reading');paintPaper()
+return `<button id="moreRead" aria-label="打开阅读菜单" aria-haspopup="dialog" onclick="openReaderMenu()">⋯</button>
+<dialog id="drawer" aria-label="阅读菜单">
+<nav><strong>阅读菜单</strong><span></span><button aria-label="关闭菜单" onclick="$('drawer').close()">关闭</button></nav>
+<button class="go" onclick="$('drawer').close();worldList()">← 回到首页</button>
+<details class="readPrefs"><summary>阅读设置</summary>
+<label><input type="checkbox" id="pref_pages">仿真书页翻动</label><small>关闭时上下滚动。翻页时可左右滑动，也可轻点正文左右两侧。</small>
+<p>阅读背景</p><div id="palette">${papers.map(([name,c])=>`<button style="--swatch:${c}" data-paper="${c}" onclick="choosePaper(this.dataset.paper)">${name}</button>`).join('')}</div>
+<label>自选颜色<input type="color" id="paperColor" oninput="choosePaper(this.value)"></label>
+<details><summary>手动调色</summary>${['红','绿','蓝'].map((name,i)=>`<label>${name}<input type="range" min="0" max="255" id="rgb${i}" oninput="mixPaper()"></label>`).join('')}</details><label><input type="checkbox" id="pref_hide">隐藏行动选项</label><small>仍可自己输入行动。</small>
+<label><input type="checkbox" id="pref_auto">自动续写日常</label><small>读到末尾再翻时，按主角性格和过往决定推进。每次使用 AI 并计费，关键选择停下。</small><label><input type="checkbox" id="pref_all">重要决定也自动选择</label></details>
+<button onclick="$('drawer').close();editPace()">叙事设置</button>
+<button onclick="$('drawer').close();$('settings').showModal()">${key?'AI 已开启 · 设置':'连接 DeepSeek'}</button>
+<nav><button id="fullBtn" onclick="$('drawer').close();fullRead()">${document.body.classList.contains('focus')?'退出全屏':'全屏'}</button><button id="nightBtn" onclick="night();this.textContent=document.body.classList.contains('night')?'日间':'夜读'">夜读</button></nav>
+<nav><button onclick="resizeText(-1)">小字</button><small id="sizeNow"></small><button onclick="resizeText(1)">大字</button></nav></dialog>`}
+let menuY=0
+window.addEventListener('scroll',()=>{
+let btn=$('moreRead')
+if(!btn||Math.abs(scrollY-menuY)<8&&scrollY>20)return
+btn.classList.toggle('quiet',scrollY>50&&scrollY>menuY&&scrollY+innerHeight<document.documentElement.scrollHeight-12)
+menuY=scrollY
+},{passive:true})
+function mountReader(){
+menuY=0
+let d=$('drawer')
+for(let item of app.querySelectorAll('.page > details'))d.append(item)
+d.onclick=e=>{if(e.target===d&&e.clientX<d.getBoundingClientRect().left)d.close()}
+d.addEventListener('close',()=>{d.scrollTop=0})
+}
+async function askDelete(id){
+if(!key)return
+if(!await loadWorld(id))return
+if(busy)return
+const original=read(id)
+if(!original)return home()
+const w=original,dialog=$('deleteDialog')
+$('deleteInfo').textContent='将永久删除《'+w.name+'》的世界设定、小说正文、人物记忆和全部进度（共 '+(w.log.length+1)+' 页）。无法撤销。已导出的小说和备份文件会保留。'
+$('confirmDelete').onclick=async()=>{
+dialog.close()
+if(read(id)?.rev!==original.rev){home();alert('存档已变动，本次未删除。');return}
+try{await erase(id,w.rev)}catch{return alert('存档变动，未删除。请刷新。')}
+home()
+}
+dialog.onclose=()=>{$('confirmDelete').onclick=null}
+dialog.showModal()
+}
+function home(){
+if(!busy){rememberPos();if(db)for(let [id,w] of shelf)if(w.log&&w.rev){let {log,...meta}=w;shelf.set(id,meta)}}
+if(!busy){focusMode(false);document.body.classList.remove('reading')}
+if(busy)return
+let all=[...shelf.values()].sort((a,b)=>b.date-a.date)
+let list=all.filter(w=>w.arch===arch)
+let picks=arch?'':`<h2>选择世界</h2><div class="grid picks">${templates.map((t,i)=>{
+let saved=all.find(w=>w.name===t[0]&&(w.seed===intro(i,w.fun??1))&&w.rules===t[3])
+let button=saved?`<button class="go" onclick="play('${saved.id}')">${ended(saved)?'回看故事':key?'继续故事':'查看历史'}</button>`:key?`<button class="go" onclick="start(${i})">开始故事</button>`:'<button onclick="settings.showModal()">连接 AI 后开始</button>'
+return `<section><small>0${i+1}　/　${t[1]}</small><h2>${t[0]}</h2><p>${openings[i][0]}</p>${button}</section>`
+}).join('')}</div>`
+delete app.dataset.id
+app.innerHTML='<small>私人藏书  /  '+list.length+' 卷</small><nav><h1>'+(arch?'已归档':'世界列表')+'</h1><span></span>'+(key?'<button class="go" onclick="create()">＋ 新建世界</button>':'<button class="go" onclick="settings.showModal()">连接 AI</button>')+'</nav>'+(key?'':'<p>只读模式 · 可查看简介与历史。连接 AI 后可开始或继续故事。</p>')+picks+(!arch&&list.length?'<h2>我的进度</h2>':'')+'<div class="grid">'+list.map(w=>'<section><small>'+esc(w.genre)+'　·　第 ' +((w.count??w.log.length)+1)+' 页</small><h2>'+esc(w.name)+'</h2>'+tagLine(w)+'<p>'+esc((w.lastText||w.log?.at(-1)?.story||w.seed).slice(0,65))+'</p><nav><button class="go" onclick="play(\''+w.id+'\')">'+(ended(w)?'主角已故 · 回看':key?'继续阅读 →':'查看历史')+'</button><button onclick="exportNovel(\''+w.id+'\')">导出小说</button>'+(key?'<button class="removeWorld" onclick="askDelete(\''+w.id+'\')">删除世界</button>':'')+'<small>'+esc(w.place)+' · '+new Date(w.date).toLocaleDateString()+'</small></nav></section>').join('')+'</div>'+'<nav><button onclick="arch=!arch;home()">'+(arch?'返回世界列表':'已归档')+'</button>'+(key?'<button onclick="$(\'file\').click()">导入存档</button><input hidden style="display:none" type=file accept=".json" id=file onchange="restore(this)">':'')+'</nav>'
+scrollTo(0,0)}
+const gifts=['无','随身宝物','非数值系统','特殊天赋','随身空间','前世记忆','随身导师','自定义','数值系统']
+const kits={
+'成长升级':[['等级',1,100],['经验',0,''],['积分',0,'']],
+'铜币提现':[['铜币',3000,''],['现金（元）',80,''],['商誉',0,'']],
+'经营财富':[['铜币',0,''],['现金（元）',0,''],['声望',0,'']],
+'航海物资':[['饮用水（瓶）',2,''],['修补板',1,''],['缆绳（米）',10,'']],
+'自定义':[['',0,'']]}
+function baseGift(i){if(i===3)return {type:'数值系统',text:'私人商路系统。按规则结算铜币、现金与商誉，仅限小说世界。',rows:kits['铜币提现']};return i===0?{type:'随身宝物',text:'旧铜壶每逢月圆凝出一滴灵露，只能催熟活草。'}:i===1?{type:'数值系统',text:'航海系统只能鉴定与合成，不凭空补给。消耗与打捞按实际数量记账。',rows:kits['航海物资']}:null}
+function checkRows(rows){
+if(!Array.isArray(rows)||!rows.length||rows.length>6)throw Error('请设置 1 至 6 项数值。')
+let names=new Set()
+for(let row of rows){
+if(!Array.isArray(row)||row.length!==3)throw Error('数值格式错误')
+let [n,v,m]=row
+if(typeof n!=='string'||!n.trim()||n.length>12||names.has(n))throw Error('数值名称不能为空或重复，最多 12 字。')
+names.add(n)
+if(!amount(v)||v<0||m!==''&&(!amount(m)||m<1||v>m))throw Error('初始值须为非负数（最多两位小数），上限可留空，不能低于初始值。')
+}
+return rows}
+function addMeter(row=['',0,'']){
+let list=$('meters')
+if(list.children.length>=6)return alert('最多 6 项')
+let item=document.createElement('div');item.className='meterRow'
+item.innerHTML='<input maxlength="12" aria-label="数值名称" placeholder="名称"><input inputmode="decimal" aria-label="初始值" placeholder="初始"><input inputmode="decimal" aria-label="上限" placeholder="不限"><button type="button" aria-label="移除数值">×</button>'
+row.forEach((v,i)=>item.children[i].value=v)
+item.lastElementChild.onclick=()=>item.remove()
+list.append(item)}
+function loadKit(){ $('meters').replaceChildren();kits[$('kit').value].forEach(addMeter)}
+function showGift(){
+$('giftText').hidden=$('gift').value==='无'
+$('meterBox').hidden=$('gift').value!=='数值系统'
+}
+function setGift(i){
+let g=baseGift(i);$('gift').value=g?.type||'无';$('giftText').value=g?.text||''
+$('kit').value=i===3?'铜币提现':i===1?'航海物资':'成长升级';loadKit();showGift()
+}
+function getGift(){
+let type=$('gift').value
+if(type==='无')return null
+let g={type,text:$('giftText').value.trim()}
+if(type==='数值系统'){
+let num=v=>/^\d+(?:\.\d{1,2})?$/.test(v)?Number(v):NaN
+g.rows=checkRows([...$('meters').children].map(el=>{
+let [n,v,m]=[...el.querySelectorAll('input')].map(x=>x.value.trim())
+return [n,num(v),m===''?'':num(m)]}))
+}
+return g}
+function giftInfo(g){
+if(!g)return ''
+return '<p><b>'+esc(g.type)+'</b>　'+esc(g.text)+'</p>'+(g.rows?'<p>'+g.rows.map(([n,v,m])=>esc(n)+'　'+v+(m===''?'':' / '+m)).join('<br>')+'</p>':'')}
+function ledger(w,events=w.log){
+if(w.gift?.type!=='数值系统')return
+let rows=checkRows(w.gift.rows).map(r=>r.slice()),history=[]
+for(let [i,e] of events.entries()){
+if(e.changes===undefined)continue
+if(!Array.isArray(e.changes)||e.changes.length>rows.length)throw Error('数值变动格式错误')
+let used=new Set()
+for(let d of e.changes){
+if(!Array.isArray(d)||d.length!==3)throw Error('数值变动格式错误')
+let [name,delta,why]=d,r=rows.find(x=>x[0]===name)
+if(!r||used.has(name)||!amount(delta)||!delta||typeof why!=='string'||!why.trim()||why.length>60)throw Error('数值变动重复、缺少原因或项目不符')
+used.add(name)
+let v=(Math.round(r[1]*100)+Math.round(delta*100))/100
+if(!amount(v)||v<0||r[2]!==''&&v>r[2])throw Error('数值超出范围：'+name)
+r[1]=v
+history.push([i+1,name,delta,why,v])
+}}
+return {rows,history}}
+function installStatus(w){
+if(!w.gift)return
+let ledgerData=ledger(w),drawer=$('drawer'),tab=document.createElement('details')
+tab.innerHTML='<summary>'+(ledgerData?'系统状态 · 最新':'金手指设定')+'</summary>'+giftInfo({...w.gift,rows:ledgerData?.rows})
+if(ledgerData){
+let entries=ledgerData.history
+tab.innerHTML+='<small>当前存档 · 第 '+w.log.length+' 次行动后</small><details><summary>数值变动记录</summary>'+(entries.length?entries.reverse().map(([i,n,d,why,b])=>'<p>第 '+i+' 次 · '+esc(n)+' '+(d>0?'+':'')+d+' → '+b+'<br><small>'+esc(why)+'</small></p>').join(''):'尚无变动')+'</details>'
+}
+drawer.insertBefore(tab,drawer.querySelector('.readPrefs'))
+}
+async function start(i){if(!key||busy)return;let w=book(templates[i]);w.gift=baseGift(i);w.fun=1;w.seed=intro(i);w.path=[4,7,6,8][i];w.hero=['陆青','林安','顾言','周远'][i];[w.role,w.goal,w.tone]=profiles[i];if(await save(w))play(w.id)}
+const profiles=[
+['穿越成杂役的农学研究生','保住药园，换取第一部修行功法','凡人逆袭，细腻种田'],
+['有五年修船经验的船厂工人','和妹妹修好船，找到淡水与父亲地图上的岛','海上求生，家人互助'],
+['替失踪哥哥值班的临时前台','识破旅馆规则，追查哥哥的下落','悬疑克制，公平推理'],
+['修手机的夜班跑商玩家','试清兑换规则，攒下第一笔本钱，让母亲不用再凌晨起床摆摊','都市轻喜剧，经营成长与亲情']]
+const tagGroups=[
+['常用',['爽文','腹黑','耽美','甜宠','无CP','慢热','轻松搞笑','逆袭']],
+['氛围与节奏',['治愈','日常','热血','沙雕','虐心','权谋','烧脑','快节奏','细水长流']],
+['人物与关系',['群像','大女主','双男主','双女主','言情','百合','青梅竹马','双强','相爱相杀','成长型','扮猪吃虎']],
+['题材与玩法',['系统流','修仙','穿越','重生','末世','无限流','悬疑推理','规则怪谈','种田','经营','囤货','全民求生','大航海','都市异能','赛博朋克']]]
+let picked=[]
+function tagLine(w){return Array.isArray(w.tags)&&w.tags.length?'<small class="tagLine">'+w.tags.slice(0,6).map(t=>'#'+esc(t)).join('　')+'</small>':''}
+function toggleTag(t,adding=false){
+let i=picked.findIndex(x=>x.toLowerCase()===t.toLowerCase()),msg=$('tagMsg')
+msg.textContent=''
+if(!t||[...t].length>8||/[，,、#]/.test(t)){msg.textContent='一次填一个标签，限 1–8 个字。';return}
+if(i>=0){if(adding){msg.textContent='已经选过这个标签了。';return}picked.splice(i,1)}
+else if(picked.length>=6){msg.textContent='最多选 6 个，点已选标签可取消。';return}
+else picked.push(t)
+if(adding)$('tagInput').value=''
+renderTags()
+}
+function renderTags(){
+$('tagCount').textContent=picked.length+' / 6'
+function button(t,on){return '<button type="button" data-tag="'+esc(t)+'" aria-pressed="'+on+'">'+esc(t)+(on?' ×':'')+'</button>'}
+$('selectedTags').innerHTML=picked.filter(t=>!tagGroups[0][1].includes(t)).map(t=>button(t,true)).join('')
+for(let [i,g] of tagGroups.entries())$('tags'+i).innerHTML=g[1].map(t=>button(t,picked.includes(t))).join('')
+}
+function setupTags(){
+picked=[];renderTags()
+$('tagBox').onclick=e=>{if(e.target.dataset.tag)toggleTag(e.target.dataset.tag)}
+$('tagAdd').onclick=()=>toggleTag($('tagInput').value.trim().normalize('NFKC'),true)
+$('tagInput').onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing){e.preventDefault();$('tagAdd').click()}}
+}
+let explicitGift=false
+function create(){explicitGift=false;if(!key)return;pushView();
+app.innerHTML=`<form id="newbook"><nav><button type="button" onclick="leaveView()">← 返回世界列表</button></nav><small>开卷　 /　01</small><h1>你想走进怎样的世界？</h1>
+<details open><summary>一句话创建世界</summary><textarea id="idea" maxlength="1200" placeholder="例如：在一座靠交换记忆生活的城里，我是唯一不会遗忘的人。"></textarea><button id="draft" type="button" onclick="draftWorld()">生成详细设定</button> <button type="button" id="sample">填入示例</button><p id="feedback">只请求一次。可以写口语、玩法和生活目标，草稿可修改。</p></details>
+<label>玩梗频率<select id="fun">${humorLabels.map((t,i)=>'<option '+(i===1?'selected':'')+'>'+t+'</option>').join('')}</select></label><small id="funHelp"></small><div id="tagBox" class="tagBox"><nav><b>故事标签</b><span></span><small id="tagCount"></small></nav><small>可选，点亮标签后再生成。点击已选标签可取消。</small><div class="chips" id="selectedTags"></div><div class="chips" id="tags0"></div><details><summary>更多标签</summary>${tagGroups.slice(1).map(([label],i)=>'<small>'+label+'</small><div class="chips" id="tags'+(i+1)+'"></div>').join('')}</details><nav><input id="tagInput" placeholder="自定义标签，最多 8 字" maxlength="8" enterkeyhint="done"><button id="tagAdd" type="button">添加</button></nav><output id="tagMsg" aria-live="polite"></output></div>
+<details id="manual"><summary>自定义设定或选择底稿</summary>
+<label>选择故事底稿<select id="tpl">${templates.map(t=>'<option>'+t[0]+' · '+t[1]+'</option>').join('')}<option>从空白开始</option></select></label>
+<div class="pair"><label>世界名<input id="titleField" required maxlength="30"></label><label>故事基调<input id="tone" maxlength="30" placeholder="如温暖治愈"></label></div>
+<label>世界怎样运转？<textarea required id="rules" maxlength="600" style="min-height:9em" placeholder="写下时代、特别之处和绝不能打破的规则。"></textarea></label>
+<small>入戏　 /　02</small><h2>你是谁？</h2><div class="pair"><label>名字<input required id="hero" maxlength="30"></label><label>身份<input id="role" maxlength="60"></label></div>
+<label>你最想做成的事<input id="goal" maxlength="180" placeholder="留空也可以，边走边决定"></label>
+<label>叙述视角<select id="voice"><option>第二人称 · 你</option><option>第一人称 · 我</option><option>第三人称 · 角色名</option></select></label>
+<label>小说文风<select id="style"><option>随故事自然变化</option><option>网文爽文</option><option>轻松搞笑</option><option>生活细腻</option><option>影视叙事</option><option>轻小说</option><option>悬疑烧脑</option><option>慢热日常</option></select></label><label>主角性格（可留空，从行动推断）<input id="persona" maxlength="60"></label>
+<label>故事怎样持续发展？<textarea id="loop" maxlength="260" placeholder="主角能做什么？投入和收获如何影响下一步？"></textarea></label>
+<label>生活与人际关系<textarea id="ties" maxlength="260" placeholder="谁在乎你？他们想要什么，又有哪些顾虑？"></textarea></label>
+<details id="more"><summary>调整开场、人物和隐藏线索</summary><label>起点<input id="place" maxlength="30"></label><label>开篇正文<textarea id="seed" maxlength="800"></textarea></label><label>相遇的人<input id="npc" maxlength="30"></label><label>这个人的性格<input id="temper" maxlength="60"></label><label>这个人自己的愿望<input id="wish" maxlength="80"></label><label>下一站<input id="dest" maxlength="30"></label><label>秘密，每行一条，按调查顺序揭示<textarea id="secret" maxlength="400"></textarea></label></details>
+</details>
+<details id="power"><summary>特殊能力与系统 · 自动识别</summary>
+<label>主角的金手指<select id="gift" onchange="$('giftText').value='';showGift()">${gifts.map(n=>'<option>'+n+'</option>').join('')}</select></label>
+<textarea id="giftText" maxlength="240" placeholder="名称、作用与限制。例如：小绿瓶可以催熟灵药，不能直接提升修为。"></textarea>
+<div id="meterBox" hidden><label>数值模板<select id="kit" onchange="loadKit()">${Object.keys(kits).map(n=>'<option>'+n+'</option>').join('')}</select></label><small>名称 / 初始值 / 上限（可留空） · 最多两位小数</small><div id="meters"></div><button type="button" onclick="addMeter()">＋ 添加数值</button><p><small>最多 6 项。锁定后从「⋯ → 系统状态」查看。兑换比例和升级条件请写在上方。</small></p></div>
+</details>
+<label id="checkLabel" hidden>AI 补充或待确认的设定 · 仅供核对<p id="checkText"></p><small>如有偏差，请修改上方设定及下方人物与开场，再预览。</small></label><p id="explain"></p><button class="go">预览开篇 →</button></form><div class="page" id="preview" hidden></div>`
+$('fun').onchange=()=>{
+let i=$('tpl').selectedIndex,l=$('fun').selectedIndex
+$('funHelp').textContent=['不刻意玩梗，保留自然对白。','约每三段续写给一次玩梗机会。','每次续写最多一处。','每次续写最多两处，严肃场景自动收敛。'][l]
+if(i<templates.length&&humorLabels.some((_,j)=>$('seed').value===intro(i,j)))$('seed').value=intro(i,l)
+}
+$('fun').onchange();setupTags();$('power').oninput=()=>explicitGift=true;$('power').onchange=()=>explicitGift=true;$('sample').onclick=()=>{if(!$('idea').value.trim()||confirm('用示例替换当前灵感？'))$('idea').value='我在一款虚构游戏里通过对局获得铜币，铜币可以在故事里提现。我想留一部分继续玩，争取更多铜币，另一部分补贴家用，改善家人的生活。家人各有想法，我想自己决定怎么分配。'}
+$('tpl').onchange=()=>fill($('tpl').selectedIndex);$('tpl').selectedIndex=templates.length;fill(templates.length)
+$('newbook').oninput=describe
+$('newbook').addEventListener('invalid',()=>{$('manual').open=true},true)
+$('newbook').onsubmit=e=>{e.preventDefault();let w;try{w=worldForm()}catch(err){return alert(err.message)}
+if(!w.rules||!w.name||!w.hero||w.place===w.dest)return alert('请填写世界名、规则与姓名，并确保起点和下一站不同。')
+pushView();$('newbook').hidden=true;$('preview').hidden=false
+$('preview').innerHTML='<button onclick="worldList()">← 返回世界列表</button> <button onclick="leaveView()">← 返回修改</button><br><small>开篇预览 · 确认后锁定本卷设定</small><h1>'+esc(w.name)+'</h1>'+tagLine(w)+giftInfo(w.gift)+'<p>'+esc([w.rules,w.loop,w.ties,w.temper||w.wish?[w.npc,w.temper,w.wish].filter(Boolean).join(' · '):''].filter(Boolean).join('\n\n'))+'</p><small>'+esc([w.hero,w.role,w.goal,w.persona,w.style,humorLabels[w.fun]].filter(Boolean).join(' · '))+'</small>'+novel(w.seed)+'<p>'+esc($('explain').textContent)+'</p><nav><button id="back">继续修改</button><button class="go" id="begin">锁定并进入故事</button></nav>'
+$('back').onclick=leaveView
+$('begin').onclick=async()=>{if(await save(w)){arch=false;play(w.id)}};scrollTo(0,0)}
+scrollTo(0,0)}
+function fill(i){
+explicitGift=i<templates.length;setGift(i)
+$('checkLabel').hidden=true
+for(let k of ['loop','ties','temper','wish'])$(k).value=''
+let t=templates[i]||Array(9).fill(''),p=profiles[i]||['','','']
+for(let [k,v] of Object.entries({titleField:t[0],hero:['陆青','林安','顾言','周远'][i]||'旅人',role:p[0],goal:p[1],tone:p[2],rules:t[3],place:t[2],seed:i<templates.length?intro(i,$('fun').selectedIndex):'',secret:t.slice(5,7).join('\n'),npc:t[7],dest:t[8]}))$(k).value=v
+describe()}
+function worldForm(){
+let i=$('tpl').selectedIndex,t=templates[i],get=k=>$(k).value.trim(),w=book(t||templates[0])
+Object.assign(w,{persona:get('persona'),style:get('style'),gift:getGift(),fun:$('fun').selectedIndex,tags:[...picked],loop:get('loop'),ties:get('ties'),temper:get('temper'),wish:get('wish'),name:get('titleField'),genre:t?.[1]||'原创',hero:get('hero'),role:get('role'),goal:get('goal'),tone:get('tone'),voice:get('voice'),place:get('place')||'出发地',rules:get('rules'),npc:get('npc')||'陌生人',dest:get('dest')||'路口',hidden:get('secret').split('\n').filter(x=>x.trim())})
+w.seed=get('seed')||w.place+'。'+w.npc+'停在你面前，似乎有话要说。'+(w.goal?'你还记得此行的目的：'+w.goal+'。':'')
+if(t&&[w.place,w.rules,w.seed,...w.hidden,w.npc,w.dest].join('\n')===t.slice(2).map((v,j)=>j===2?intro(i,w.fun):v).join('\n'))w.path=[4,7,6,8][i]
+return w}
+function describe(){$('explain').textContent='每个世界只保留一份进度，行动后自动更新。主角死亡后仅可回看。'}
+const draftSchema={
+titleField:'世界名|书名|标题|世界名称|小说名|title|worldTitle|worldName|name',hero:'主角姓名|主角名字|主角|姓名|heroName|protagonist|playerName',tone:'基调|故事基调|风格|style',role:'身份|主角身份|identity',goal:'目标|主角目标|心愿|goals',place:'起点|起始地点|地点|location|startLocation',npc:'人物称呼|相遇的人|首位人物|人物|npcName',dest:'下一站|目的地|destination|nextLocation',rules:'核心规则|世界规则|世界观|世界设定|规则|背景|worldRules|worldview|setting|background',loop:'持续玩法|核心玩法|玩法|gameplay|coreLoop',ties:'生活与人际关系|生活压力与关系|人际关系|关系|relationships',temper:'性格|人物性格|personality',wish:'独立目标|愿望|人物目标|npcGoal',seed:'开篇正文|开场|开篇|第一幕|opening|openingScene|intro|story',secret:'隐藏事实|隐藏线索|秘密|secrets|clues',check:'待确认|假设|assumptions'}
+function parseDraft(raw,idea){
+let norm=s=>s.toLowerCase().replace(/[\s_：:()-]/g,'')
+let text=v=>typeof v==='string'?v.trim():Array.isArray(v)?v.map(text).filter(Boolean).join('\n'):''
+let best={},score=-1
+function visit(obj,depth){
+if(!obj||typeof obj!=='object'||depth>3)return
+let map=new Map(Object.entries(obj).map(([k,v])=>[norm(k),text(v)]))
+let fields={}
+for(let [k,labels] of Object.entries(draftSchema)){
+let names=labels.split('|')
+fields[k]=[k,...names,...names.map(n=>k+n)].map(x=>map.get(norm(x))).find(Boolean)||''
+}
+let points=Object.values(fields).filter(Boolean).length
+if(points>score){best=fields;score=points}
+for(let v of Object.values(obj))visit(v,depth+1)
+}
+visit(raw,0)
+let o=best,notes=[]
+if(!o.rules&&!o.seed)throw Error('草稿缺少世界规则和开篇，未能识别有效内容。')
+if(!o.titleField){o.titleField=/铜币/.test(idea)?'我的铜币人生':'未命名世界';notes.push('世界名暂用「'+o.titleField+'」')}
+if(!o.hero){o.hero='旅人';notes.push('主角暂名「旅人」')}
+if(!o.rules){o.rules=idea;notes.push('暂用原始灵感作为规则，请补充')}
+if(!o.seed)notes.push('缺少开场，可展开下方设置补写')
+if(o.place&&o.place===o.dest){o.dest='';notes.push('下一站与起点重复，请另选')}
+for(let k of Object.keys(draftSchema)){
+if(k==='check')continue
+let max=$(k).maxLength
+if(max>0&&o[k].length>max){
+let label=draftSchema[k].split('|')[0]
+notes.push(label+'过长，已缩短')
+o.check+='\n'+label+'原文：'+o[k]
+o[k]=o[k].slice(0,max).replace(/[\uD800-\uDBFF]$/,'')
+}
+}
+return {o,notes}
+}
+async function draftWorld(){
+if(!key)return $('settings').showModal()
+let idea=$('idea').value.trim()
+if(!idea||busy)return $('feedback').textContent='先写一句故事灵感。'
+busy=true;writing('正在构思世界');document.body.inert=true;$('feedback').textContent='正在起草…'
+try{
+const guide=`将玩家的一段口述扩写成可长期生活的互动小说。先辨别背景、特殊能力、资源、目标、关系和因果，再生成一致的开局。忠实保留具体名词、限制和并行愿望，不要换成通用冒险。语音转写有歧义时保留原词，列出暂定解释，不捏造真实游戏官方规则。虚构收益不代表现实可兑现。无需再问，直接产出可修改的草稿。
+若有获取和分配资源的玩法，讲清来源、使用或转换条件、失败成本、留作下次投入与改善生活的取舍。不同资源分别记录，不能重复用。若玩家提到家庭，用有自己愿望和态度的家人作为首位人物，写出一件生活中的具体小事。非相关题材不硬加经济或家人。留足自主决定的空间，不设固定结局，不强加危机。
+只返回一个 JSON 对象，除 gift 外每个字段都是字符串。titleField书名、tone基调、hero姓名、place起点、npc人物称呼、dest与起点不同的下一站各不超20字。role身份40字内，goal近期及长期心愿100字内。rules用150到260字写时代、环境、例外规则和界限。loop用80到150字写持续玩法和一次具体取舍。ties用80到150字写生活压力与关系。temper此人的性格40字内，wish此人的独立目标60字内。seed用180到300字第二人称写有细节的开场，用行动或对话体现核心玩法，按小说短段落换行，首次重要抉择前停笔，不列选项。secret两条尚未知晓的事实以换行隔开。check简列语音歧义、补充的数值或假设，最多120字，没有则留空。各栏避免重复。`
+let gift;try{gift=explicitGift?getGift():null}catch(err){$('feedback').textContent=err.message;return}
+let raw=await generate(key,modelName,guide+(explicitGift?'使用玩家选定能力，未指定则无。':'额外附gift对象{type,text,rows}。只有确需追踪余额、积分等才用数值系统，rows为1到6个[名称,初始数字,上限数字或空字符串]，最多两位小数。其他类型不写rows。类型可选无、随身宝物、非数值系统、特殊天赋、随身空间、前世记忆、随身导师、数值系统。不要给普通人硬加能力。')+'严格照此结构输出，键名必须原样保留，不套外层对象：'+JSON.stringify(Object.fromEntries(Object.entries(draftSchema).map(([k,v])=>[k,v.split('|')[0]])))+'。优先使用指定金手指，rows为名称、初始余额、上限（空为不限），开篇不改变余额。设定只在匹配题材时使用模板默认金手指，不照搬无关人物。'+humor($('fun').selectedIndex)+'通过一件具体的事交代主角原先的生活和来到此地的原因，不强加穿越。故事标签仅作偏好，融入人物、情节与开篇文风，不照抄标签，不得覆盖玩家明确设定。',{灵感:idea,性格:$('persona').value,文风:$('style').value,故事标签:picked,金手指:gift},2400)
+let {o,notes}=parseDraft(raw,idea)
+if(!explicitGift){
+let g=raw.gift||{}
+setGift(templates.length)
+if(!g.type&&/小绿瓶|宝物|宝瓶|灵壶/.test(idea)){g.type='随身宝物';g.text=idea.slice(0,220)}
+if(gifts.includes(g.type)&&g.type!=='无'){
+$('gift').value=g.type;$('giftText').value=clean(g.text,240)
+if(g.type==='数值系统'){
+try{let rows=checkRows(g.rows);$('kit').value='自定义';$('meters').replaceChildren();rows.forEach(row=>addMeter(row.slice(0,3)))}
+catch{$('gift').value='非数值系统';notes.push('未识别到有效初始值，未开启账本，可展开特殊能力设置')}}
+showGift()
+}else if(/铜币/.test(idea)&&/提现/.test(idea)&&!g.type){setGift(3);notes.push('暂用铜币提现初始值，请核对')}
+}
+$('manual').open=true
+let fields=Object.keys(draftSchema).filter(k=>k!=='check')
+$('tpl').selectedIndex=templates.length;fields.forEach(k=>$(k).value=o[k].trim())
+$('checkText').textContent=o.check.trim();$('checkLabel').hidden=!$('checkText').textContent
+$('voice').selectedIndex=0;describe();$('feedback').textContent=notes.length?'已生成可编辑草稿。'+notes.join('；')+'。':'已生成草稿。请核对设定，满意后再锁定。'
+}catch(err){$('feedback').textContent=(/^(草稿|接口返回)/.test(err.message)?err.message:err instanceof SyntaxError?'AI 返回的草稿格式不完整。':'起草失败，请检查网络或稍后重试。')+'原表单已保留。'}finally{writing('');busy=false;document.body.inert=false}}
+function manuscript(w){
+let titles=new Map(chapters(w).map((p,i)=>[p.i,'第 '+(i+1)+' 章　'+p.title]));return [w.seed,...w.log.map(e=>e.story)].flatMap((s,i)=>titles.has(i)?[titles.get(i),...paragraphs(s)]:paragraphs(s)).map(p=>'　　'+p).join('\r\n\r\n')+'\r\n'
+}
+async function exportNovel(id){
+if(!await loadWorld(id))return
+let w=read(id)
+if(!w)return
+let name=(w.name.replace(/[\\/:*?"<>|\x00-\x1f]/g,'_').slice(0,60)||'小说')+'.txt'
+let content='\uFEFF'+manuscript(w)
+if(window.Shiye)return window.Shiye.exportNovel(name,content)
+let link=document.createElement('a')
+link.href=URL.createObjectURL(new Blob([content],{type:'text/plain;charset=utf-8'}))
+link.download=name;document.body.append(link);link.click();link.remove()
+setTimeout(()=>URL.revokeObjectURL(link.href),60000)
+}
+function download(id){if(!key)return;if(window.Shiye)return window.Shiye.exportBook(JSON.stringify(read(id)));let a=document.createElement('a');a.download=read(id).name+'.json';a.href=URL.createObjectURL(new Blob([JSON.stringify(read(id))],{type:'application/json'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}
+async function restore(el){if(!key)return;try{let w=JSON.parse(await el.files[0].text());if(!['hero','name','rules','place','npc','dest','seed','genre'].every(k=>typeof w[k]==='string')||![w.hidden,w.known].every(a=>Array.isArray(a)&&a.every(s=>typeof s==='string'))||!Array.isArray(w.log)||!w.log.every(e=>typeof e.story==='string'&&typeof e.memo==='string'&&typeof e.action==='string'&&Array.isArray(e.choices)&&e.choices.every(s=>typeof s==='string'))||!Number.isInteger(w.trust??0))throw Error();if(typeof w.id!=='string'||!/^[a-f0-9]{8}-(?:[a-f0-9]{4}-){3}[a-f0-9]{12}$/i.test(w.id))throw Error()
+if(w.gift){if(!gifts.includes(w.gift.type)||typeof w.gift.text!=='string'||w.gift.type!=='数值系统'&&w.gift.rows)throw Error();ledger(w)}
+if(w.schema>3)throw Error();delete w.rev;if(shelf.has(w.id)){el.value='';return alert('世界列表中已存在这份存档，已保留本地进度。')}
+w.arch=arch=false;w.date=Date.now();if(await save(w))home()}catch{alert('无法读取，请选用拾页导出的 JSON 存档。')}}
+async function manage(id){if(!key)return;let w=read(id);w.arch=!w.arch;arch=false;if(await save(w))home()}
+// 从本卷事件还原人物与尚未兑现的影响。
+const locals=[
+[['寡言，重承诺','让出海的人平安回来','修补旧灯罩','灯总得有人守。'],['摆渡人','爽快，喜欢冒险','摸清退潮后的近路','给缆绳打上新结','潮水从不等人。']],
+[['谨慎，珍惜草木','保住山里的老药圃','把散落的种子分装好','有些东西，急不得。'],['送伞人','直率，讨厌欠人情','替山下的人捎回音信','晾开打湿的伞','答应的事总要算数。']],
+[['冷静，习惯反复验证','让每个人都能安全换班','核对交接时间','先对一下时间。'],['通讯员','健谈，害怕孤独','收齐家人发来的留言','整理积压的录音','听见熟悉的声音真好。']],
+[['慢热，做事周全','守好平静的生活','整理随身物件','慢慢来吧。'],['邻居','热心，好奇心强','结识更多朋友','向过路的人打招呼','多个人就多条路。']],
+[['外冷心细，讲信用','救活师父留下的灵草','检查根须','别伤了根。'],['周管事','精于算计，重规矩','按时凑足药堂的供奉','清点药材','账上不能少一株。']],
+[['果断，懂得照顾人','让家人和老人都能安全过夜','清点药品','先把人安顿好。'],['旅馆老板','务实，善议价','换够住客急需的饮水','整理棉被','咱们各取所需。']],
+[['冷静多疑，擅长观察','核实昨晚的登记记录','比对笔迹','我只信能核实的事。'],['陈默','谨慎，习惯记下时间','找到失散的同伴','校对手表','先对一下时间。']],
+[['机灵，急中生智','保护哥哥，查明父亲海图的来历','用空瓶舀水','先把漏的地方堵上。'],['唐榆','谨慎，有航海经验','回到曾经停靠的白帆岛','辨认水流','风向快变了。']],
+[['节俭要强，嘴硬心软','把早餐摊搬进有屋顶的铺面','清点明早的食材','你先顾好自己。'],['老车夫','精明，守信用','重开旧城商路','核对货单','货到了才算数。']]]
+function clean(v,n=40){return typeof v==='string'?v.trim().slice(0,n):''}
+function people(w){
+let cast=new Map(),pending=new Map(),last=-99,twist=-99
+function add(name,trait,goal,job,line){
+if(name&&!cast.has(name))cast.set(name,{name,trait,goal,job,line,mem:[],bond:0,mood:''})}
+let [one,two]=Number.isInteger(w.path)&&locals[w.path]||locals[3]
+add(w.npc,clean(w.temper,60)||one[0],clean(w.wish,80)||one[1],one[2],one[3]);if(two[0]===w.npc)two=['过客',...two.slice(1)]
+add(...two)
+w.log.forEach((e,i)=>{
+if(e.twist)twist=i
+if(Number.isInteger(e.paid)&&pending.delete(e.paid))last=i
+for(let v of Array.isArray(e.views)?e.views:[]){
+if(!v||!clean(v.name,30)||!clean(v.fact,60))continue
+add(v.name,clean(v.trait)||'随和',clean(v.goal)||'过好自己的生活','继续手头的事情','见到你真好。')
+let p=cast.get(v.name)
+p.mem.push({i,fact:clean(v.fact,60),time:e.time});p.mood=clean(v.mood)||p.mood
+p.bond=Math.max(-4,Math.min(4,p.bond+([-1,1].includes(v.delta)?v.delta:0)))
+if(clean(v.next))p.goal=clean(v.next)
+}
+if(e.later&&cast.has(e.later.name)&&Number.isInteger(e.later.delay))pending.set(i,e.later)
+})
+return {cast,pending,last,twist}}
+function options(w,s=people(w)){
+let i=templates.findIndex((t,j)=>w.seed===intro(j,w.fun??1));if(!w.log.length&&i>=0)return openings[i].slice(3)
+let all=[...s.cast.keys()],n=w.log.length,p=all[n%all.length],last=w.log.at(-1)
+let out=['找'+p+'聊聊','找'+all[(n+1)%all.length]+'聊聊']
+if(w.known.length<w.hidden.length)out.push('调查现场')
+else if(w.place!==w.dest)out.push('前往'+w.dest)
+out.push('独自走走')
+return out}
+function plan(w,s,a){
+let n=w.log.length,all=[...s.cast.values()]
+let selected=all.filter(p=>a.includes(p.name)).sort((x,y)=>y.name.length-x.name.length)
+let due=n-s.last>=4?[...s.pending].find(([i,v])=>n>=i+v.delay&&(selected.some(p=>p.name===v.name)||(!selected.length&&n>=i+v.delay+3))):null
+let active=[...new Set([...(due?[s.cast.get(due[1].name)]:[]),...selected,...all.filter(p=>w.log.at(-1)?.story.includes(p.name)),...(!selected.length&&n%4===0?[all[n%all.length]]:[])])].slice(0,2)
+let chance=pace.twists??1
+let surprise=!!(chance&&!due&&n>=6&&n-s.twist>=(chance===1?12:7)&&!w.log.at(-1)?.decision&&Math.random()<(chance===1?.09:.17))
+return {selected,due,active,surprise}}
+function brief(p,a){
+let older=p.mem.slice(0,-1),words=Array.from(a).map((c,i)=>a.slice(i,i+2)).filter(x=>x.length===2)
+let recall=older.reverse().find(x=>words.some(t=>x.fact.includes(t)))||older.at(-1)
+return [p.name,p.trait,p.goal,p.mood,p.bond>0?'亲近':p.bond<0?'有保留':'平常',recall?.fact,p.mem.at(-1)?.fact]}
+function records(w,s,e,o,plan,a){
+e.views=[]
+for(let v of Array.isArray(o.views)?o.views.slice(0,2):[]){
+if(!v)continue
+let name=clean(v.name,30),fact=clean(v.fact,60),trait=clean(v.trait),goal=clean(v.goal)
+if(!name||name===w.hero||!fact||!e.story.includes(name)||e.views.some(x=>x.name===name))continue
+if(!s.cast.has(name)&&(!trait||!goal))continue
+if(s.cast.has(name)&&!plan.active.some(p=>p.name===name))continue
+e.views.push({name,fact,trait,goal,mood:clean(v.mood,24),next:clean(v.next),delta:[-1,1].includes(v.delta)?v.delta:0})
+}
+if(plan.due&&o.paid===true&&e.views.some(v=>v.name===plan.due[1].name))e.paid=plan.due[0]
+if(plan.surprise&&o.twist===true)e.twist=true
+let v=e.views.find(x=>x.name===o.later?.name),hint=clean(o.later?.hint,50)
+if(v&&hint&&s.pending.size<10&&![...s.pending.values()].some(x=>x.name===v.name))e.later={name:v.name,hint,delay:Math.max(5,Math.min(60,parseInt(o.later.delay)||12))}
+}
+function resizeText(d){let size=Math.min(30,Math.max(16,(Number(localStorage.getItem('readSize'))||21)+d));document.body.style.setProperty('--size',size+'px');localStorage.setItem('readSize',size);if($('sizeNow')){$('sizeNow').textContent=size+' px';applyReading()}}
+function night(){localStorage.setItem('night',document.body.classList.toggle('night')?'1':'0');paintPaper()}
+resizeText(0);if(localStorage.getItem('night')==='1')document.body.classList.add('night')
+async function pinEvent(id,i){if(!key)return;
+let w=read(id),e=w.log[i]
+if(!e)return
+if(localGet('pending'+id))return alert('请先处理未保存的草稿。')
+if(!e.pinned&&w.log.filter(a=>a.pinned).length>=3)return alert('最多标记三段，请先取消一段。')
+w.log[i]=e={...e,pinned:!e.pinned};w.date=Date.now()
+if(await save(w,i))$('pin'+i).textContent=e.pinned?'★ 已牢记':'☆ 让 AI 记住'}
+function readOnly(w){
+let dead=ended(w)
+app.dataset.id=w.id
+app.innerHTML='<div class="page">'+readingTools()+'<small>'+(dead?'主角已故 · 本卷封存':'只读 · 故事回顾')+'</small><h1>'+esc(w.name)+'</h1><details><summary>世界简介</summary>'+tagLine(w)+'<p>'+esc([w.rules,w.loop,w.ties].filter(Boolean).join('\n\n'))+'</p></details>'+novel(w.log.at(-1)?.story||w.seed)+(dead?'<h2>此生终章</h2><p>主角已故，故事留在这里。你仍可以随时回来阅读。</p>':'')+'<nav><button onclick="worldList()">← 返回世界列表</button><button onclick="exportNovel(\''+w.id+'\')">导出小说</button>'+(key?'<button id="exportDead">备份存档</button>':'<button onclick="settings.showModal()">连接 AI</button>')+'</nav></div>'
+mountReader();setupPaper(w);if(key){$('exportDead').onclick=()=>download(w.id)}}
+async function play(id){
+if(!await loadWorld(id))return
+if(!app.dataset.id)pushView();let current=read(id)
+if(!current)return home()
+if(!key||ended(current)){return readOnly(current)}
+let w=read(id),last=w.log.at(-1),s=people(w),choices=key&&last?.choices.length?[...new Set([...last.choices,...(last.decision?[]:options(w,s).slice(0,1))])]:options(w,s)
+let cards=[...s.cast.values()].filter(p=>p.mem.length).map(p=>'<details><summary>'+esc(p.name)+' · '+new Set(p.mem.map(x=>x.i)).size+' 次相遇</summary>'+p.mem.slice(-4).map(m=>'<p><small>第 '+(m.i+2)+' 页</small>　'+esc(m.fact)+'</p>').join('')+'</details>').join('')
+app.innerHTML='<div class="page">'+readingTools()+'<small>'+esc(w.place)+'　 /　第 '+(w.log.length+1)+' 页　 ·　已保存</small><h2>'+esc(w.name)+'</h2><details><summary>人物、线索与存档</summary>'+tagLine(w)+'<p>'+esc([w.role,w.goal,w.tone,w.persona,w.style,humorLabels[w.fun]].filter(Boolean).join(' · '))+'</p><small>'+esc(w.hero)+'　·　'+esc(w.place)+'</small>'+(cards||'<p>相遇后，这里会记下你们的共同经历。</p>')+'<p>锁定规则　'+esc([w.rules,w.loop,w.ties].filter(Boolean).join('\n\n'))+'<br>已知线索　'+esc(w.known.join('\n')||'未发现')+'<br>本卷累计 '+w.log.reduce((n,e)=>n+(Number(e.tokens)||0),0)+' tokens</p><nav><button onclick="exportNovel(\''+id+'\')">导出小说</button><button onclick="download(\''+id+'\')">备份存档</button><button onclick="manage(\''+id+'\')">'+(w.arch?'移回世界列表':'归档')+'</button></nav></details>'+(last?'<details><summary>回看前文</summary><div id="historyList"></div></details><b>› '+esc(last.action)+'</b>':'')+novel(last?.story||w.seed)+(last?.decision?'<b>关键选择 · 接下来由你决定</b>':'')+'<nav id="opts"></nav>'+'<form id="act"><input id="action" required maxlength="160" style="margin-top:16px" placeholder="你想做什么？"><nav><small id="status">'+('进度自动保存')+'</small><span></span><button class="go">行动 →</button></nav></form></div>'
+mountReader()
+if($('historyList')){
+let holder=$('historyList'),detail=holder.parentElement
+detail.ontoggle=()=>{if(!detail.open||holder.children.length)return
+let stop=w.log.length
+function renderBatch(){
+let start=Math.max(0,stop-12)
+holder.innerHTML=w.log.slice(start,stop).map((e,j)=>`<button id="pin${start+j}" onclick="pinEvent('${id}',${start+j})">${e.pinned?'★ 已牢记':'☆ 让 AI 记住'}</button> <small>› ${esc(e.action)}</small>${novel(e.story)}`).join('')
+if(start){let b=document.createElement('button');b.textContent='查看更早的记录';b.onclick=()=>{stop=start;renderBatch()};holder.prepend(b)}else holder.insertAdjacentHTML('afterbegin',novel(w.seed))}
+renderBatch()}}
+choices.forEach(c=>{let b=document.createElement('button');b.textContent=c;b.onclick=()=>turn(id,c);$('opts').append(b)})
+$('act').onsubmit=e=>{e.preventDefault();turn(id,$('action').value.trim())};app.dataset.id=id;setupPaper(w)}
+function context(w,a,result,pl){
+let terms=new Set(a.match(/.(?=.)/gu)?.map((_,i)=>a.slice(i,i+2)))
+let old=w.log.slice(0,-2).map(e=>({m:e.memo,s:[...terms].filter(t=>e.memo.includes(t)||e.action.includes(t)).length+(e.fact?0.2:0)})).filter(x=>x.s).sort((a,b)=>b.s-a.s).slice(0,3).map(x=>x.m.slice(0,70))
+return {...recall(w,a),金手指:w.gift?[w.gift.type,w.gift.text]:undefined,当前数值:ledger(w)?.rows,故事标签:w.tags?.length?w.tags.slice(0,6):undefined,持续玩法:w.loop||undefined,生活关系:w.ties||undefined,人物:pl.active.map(p=>[...brief(p,a),p.mem.at(-1)?.time!=null?Math.floor(((w.clock||0)-p.mem.at(-1).time)/1440):null]),旧事机会:pl.due?{起因:w.log[pl.due[0]].action.slice(0,50),人物:pl.due[1].name,可能:pl.due[1].hint}:undefined,节奏:pl.surprise?'可有一次有铺垫的小意外':'自然延续，不制造意外或悬念',牢记:w.log.filter(e=>e.pinned).slice(-3).map(e=>e.memo.slice(0,70)),身份:w.role,目标:w.goal,视角:w.voice,基调:w.tone,以往选择:w.log.filter((e,i)=>w.log[i-1]?.decision).slice(-4).map(e=>e.action.slice(0,45)),上文:w.log.at(-1)?.story.slice(-130),规则:w.rules,开场:w.log.length<3?w.seed:undefined,角色:w.hero,地点:w.place,相关旧事:old,上轮抉择:w.log.at(-1)?.decision?w.log.at(-1).choices:undefined,近况:w.log.slice(-2).map(e=>[e.action.slice(0,50),e.memo.slice(0,70)]),线索:w.known.slice(-3).join(' ').slice(-400),尝试:a,已裁定:result}}
+function mobileBack(){
+let dlg=document.querySelector('dialog[open]')
+if(dlg){dlg.close();return true}
+if(busy)return true
+if(app.dataset.id||$('newbook')){leaveView();return true}
+if(arch){arch=false;home();return true}
+return false
+}
+let chatSeq=0,waiting=new Map()
+function chatDone(id,status,data){
+let resolve=waiting.get(id);waiting.delete(id)
+if(resolve)resolve({ok:status===200,status,json:async()=>JSON.parse(data)})
+}
+function postChat(url,opts){
+if(!window.Shiye)return fetch(url,opts)
+return new Promise(resolve=>{
+let id=++chatSeq;waiting.set(id,resolve)
+window.Shiye.chat(id,opts.headers.Authorization,opts.body)
+setTimeout(()=>chatDone(id,0,''),65000)
+})
+}
+function amount(n){return typeof n==='number'&&Number.isFinite(n)&&Math.abs(n)<1e12&&Math.round(n*100)/100===n}
+function trade(w,a){
+if(w.path!==8||w.gift?.type!=='数值系统'||!w.gift.rows.every((r,i)=>r[0]===kits['铜币提现'][i]?.[0])||w.gift.rows.length!==3)return
+let fixed=firstTrade(w,a),rows=ledger(w).rows
+let cash=a.match(/^(?:我要|我想|我|直接|先)?(?:提现|兑换)\s*(\d+)\s*(?:枚)?铜币[。！!]?$/)
+if(cash){
+let n=Number(cash[1])
+if(!n||n%100||n>rows[0][1])throw Error('数值不符：必须整百提现且不超过余额。')
+fixed=[['铜币',-n,'兑换现金'],['现金（元）',n/100,'铜币到账']]}
+if(/^(?:再|完成|去|继续)?(?:跑一趟新手商路|新手跑商|跑商|花 200 铜币跑一趟新手商路)[。！!]?$/u.test(a)){
+if(rows[0][1]<200)throw Error('数值不足：新手商路需要先付 200 铜币。')
+fixed=[['铜币',150,'跑商收入350扣成本200'],['商誉',1,'完成新手商路']]}
+if(/^(?:花 60 元给妈妈)?(?:交|缴|支付)摊位费[。！!]?$/u.test(a)){
+if(w.log.some(e=>e.changes?.some(r=>r[2].includes('摊位费'))))throw Error('数值不变：摊位费已经交过。')
+fixed=[['现金（元）',-60,'代缴摊位费']]}
+if(fixed)ledger(w,[...w.log,{changes:fixed}])
+return fixed}
+function baseline(w){return w.clock??({4:20*60,7:12*60,6:0,8:1438}[w.path]??480)}
+function timeline(w,a,o,e){
+let match=a.match(/(?:过了|等待|跳过|闭关|修炼|休息|度过|接下来)\s*(\d+|一|两|三|半)\s*(?:个)?(分钟|小时|天|周|星期|月|年)/)
+let minutes=Number.isInteger(o.minutes)&&o.minutes>=0?o.minutes:10
+if(match&&!e.decision)minutes=({一:1,两:2,三:3,半:.5}[match[1]]??Number(match[1]))*({分钟:1,小时:60,天:1440,周:10080,星期:10080,月:43200,年:525600}[match[2]])
+else if(/睡到明早|第二天早上|一觉到天亮/.test(a))minutes=1440-(baseline(w)%1440)+420
+else if(!/年|月|周|天|闭关|修炼|旅途|远行|跳过/.test(a))minutes=Math.min(minutes,1440)
+w.clock=baseline(w)+Math.round(Math.min(525600000,minutes))
+e.time=w.clock;e.title=clean(o.title,22)
+e.kind=clean(o.kind,10)
+e.fact=clean(o.fact,70)
+if(!e.fact&&/答应|约定|欠|承诺|归还|约好|保证/.test(e.story))e.fact=e.memo
+e.items=[]
+let inventory=new Map(w.items||[])
+for(let pair of Array.isArray(o.items)?o.items.slice(0,4):[]){
+if(!Array.isArray(pair))continue
+let n=clean(pair[0],16),state=clean(pair[1],28)
+if(!n||!state||!e.story.includes(n)||w.gift?.rows?.some(r=>r[0]===n))continue
+inventory.set(n,state);e.items.push([n,state])}
+w.items=[...inventory]
+}
+function recall(w,a){
+let focus=a+' '+w.place+' '+(w.log.at(-1)?.memo||'')
+let facts=w.log.filter(e=>e.fact)
+let selected=facts.filter(e=>Array.from(e.fact).some((_,i)=>i>0&&focus.includes(e.fact.slice(i-1,i+1))))
+return {旧约与要事:[...new Set([...selected.slice(-3),...facts.slice(-2)].map(e=>e.fact))],物品:(w.items||[]).filter(([n])=>focus.includes(n)).slice(-5),近期场景:w.log.slice(-5).map(e=>e.kind).filter(Boolean),时间:w.clock==null&&!w.path?'开场时段由情境决定':clockText(baseline(w)),章节:chapters(w).at(-1).title}}
+function discover(w,a){
+if(!/查|看|搜|翻|追|辨|比对|检查|打听|探索|询问/.test(a))return ''
+let focus=a+' '+(w.log.at(-1)?.story||w.seed).slice(-200)
+let clue=w.hidden.find(h=>!w.known.includes(h)&&Array.from(h).some((_,i)=>i>0&&focus.includes(h.slice(i-1,i+1))&&(!/^(调查现场|查看周围)$/.test(a)?a.includes(h.slice(i-1,i+1)):w.log.length>0)))
+if(clue)w.known.push(clue)
+return clue||''}
+function parseReply(value){
+let s=String(value||'').trim(),i=s.indexOf('{'),j=s.lastIndexOf('}')
+if(i<0||j<i)throw Error('回复不完整')
+s=s.slice(i,j+1)
+try{return JSON.parse(s)}catch{}
+let fixed='',inside=false,escape=false
+for(let n=0;n<s.length;n++){
+let ch=s[n]
+if(inside&&escape){escape=false;fixed+=ch;continue}
+if(inside&&ch==='\\')escape=true
+if(ch==='"')inside=!inside
+if(!inside&&ch===','&&/^\s*[}\]]/.test(s.slice(n+1)))continue
+fixed+=inside&&/[\r\n\t]/.test(ch)?JSON.stringify(ch).slice(1,-1):ch}
+return JSON.parse(fixed)}
+function failure(err){
+let m=err.message||''
+return /^(接口|数值|存档|回复|正文|草稿|死亡)/.test(m)?m:err.name==='TimeoutError'?'请求超时，服务商可能已计费。':err.name==='SyntaxError'?'返回格式不完整。':err.name==='TypeError'?'网络或跨域请求失败，请检查连接。':'剧情校验未通过，请调整行动。'}
+
+async function generate(k,m,system,data,budget,usage={}){
+let r=await postChat('https://api.deepseek.com/chat/completions',{method:'POST',headers:{Authorization:'Bearer '+k,'Content-Type':'application/json'},signal:window.AbortSignal?.timeout?.(45000),body:JSON.stringify({model:m,thinking:{type:'disabled'},max_tokens:budget,response_format:{type:'json_object'},messages:[{role:'system',content:system},{role:'user',content:JSON.stringify(data)}]})})
+if(!r.ok)throw Error('接口 '+r.status+' · '+({401:'密钥无效，请重新连接。',402:'余额不足。',429:'请求过于频繁，请稍后再试。',503:'服务繁忙。'}[r.status]||'服务暂不可用。'))
+let j=await r.json();usage.tokens=Number(j.usage?.total_tokens)||0;usage.input=j.usage?.prompt_tokens||0;usage.output=j.usage?.completion_tokens||0;let reply=j.choices?.[0];usage.raw=reply?.message?.content
+if(reply?.finish_reason==='length'&&data?.灵感)throw Error('草稿超出输出长度，请精简灵感后重试。')
+return parseReply(usage.raw)}
+async function request(k,m,data,w,pl){
+let test=typeof data==='string',p=test?{lo:50,hi:100,r:0}:pace
+let guide=(test?'':humor(w.fun??1,w.log.length))+rhythms[p.r]+' 正文写'+p.lo+'至'+p.hi+'字，含标点。按中文小说分段，段间用换行，每段一两句，重要短句可独立成段。换人说话必另起一段，同一人的提示语与台词放在一起，使用中文双引号，不加段首空格。用环境、对话和可观察的反应丰富场景，不重复已裁定文字。遇到承诺、阵营、重大风险、资源取舍或不可逆后果等未获授权的抉择，必须提前停笔，允许短于下限，decision设为true，列出两个实质不同的可行选择，不能替主角选择、表态或执行。'
+let social=test?'':'尊重持续玩法及家庭处境。承接已发生的投入、收获和支出，不能重复花费，涉及资源变化时写入摘要，不替玩家分配。开放生活，除主角确认死亡外不设结局。仅主角真实且不可逆死亡时dead为true，正文明确写出死亡，deathQuote填正文中明确说明主角死亡的原句，choices为空数组。其他人物死亡、假死、昏迷、梦境或推测均为false。不要无故判死，不强推任务或每轮抉择。人物依次为姓名、性格、目标、心情、态度、旧记忆、近记忆。让他们独立决定、拒绝或主动行事，勿共享旁白与他人记忆。JSON另含views数组，仅记正文中具名亲历者最多2个，每项{name,trait性格,goal个人目标,fact共同经历,mood内心,next改变后的目标,delta关系变化-1或0或1}，各字段简短，首次出现必填性格目标。仅重要选择附later:{name,hint可能影响,delay延后5到60轮}。旧事机会仅在合理时落实，落实后paid:true。仅允许意外时才可转折并标twist:true。地点确实改变才附place。'
+if(!test)social+='用生活动作与言外之意表现情绪。人物说话长短、用词各异，克制比喻，不复述、不总结升华，不写瞳孔一缩、嘴角弧度、空气凝固、命运齿轮。避开近期同类冲突和固定结尾。人物末项为距上次相遇天数，隔久可通过举止透露符合动机的近况，勿强塞出场。世界背景和私人信息不是人物知识，只有亲历、明确听说或有依据的猜测。跳时概括日常，兑现到期承诺。额外JSON字段：minutes本轮经过分钟数，kind场景类型，pick按主角过往性格推荐选项序号1或2，title短章名；重要约定或事实用fact，不记日常；物品变化用items如[["钥匙","已交给房东"]]。'
+if(!test&&!data.人物?.length&&!data.旧事机会)social=social.replace(/人物依次.*?旧事机会仅在合理时落实，落实后paid:true。/,'首次遇见重要人物时附views数组，每项{name,trait,goal,fact,mood}，只记其亲历。')
+if(!test&&data.当前数值)social+='当前数值每项为[名称,现值,上限或空]，以此为准。JSON必须附changes数组，无变化给[]；有变化如[["积分",3,"完成委托"]]。仅本行动实际发生且正文体现的增减，每项一次净变动（最多两位小数），名称须完全一致，原因20字内。遵守兑换条件，不透支、不超上限，能力不足就描写未成功，禁止在正文列面板。'
+if(!test&&pl.trade)social+='本轮程序已锁定以下变动，必须按此叙述，不得追加其他收支。'+JSON.stringify(pl.trade)
+let usage=test?{}:pl.usage,o=await generate(k,m,'中文冒险。按指定视角、基调和故事标签写作，标签仅是偏好，服从世界规则和玩家决定，让以往的决定切实影响人物态度与后续机会。不要代写主角内心、台词或新决定。服从规则和已裁定结果，行动仅是尝试，仅可提出数值变动建议，禁止擅改其他状态、添加线索或泄露未知事实。人物只知亲历。'+guide+social+'输出JSON {"dead":false,"decision":false,"story":"正文","memo":"40字事件摘要","choices":["可行短行动","另一行动"]}',data,Math.ceil(p.hi*2.2)+(test?240:data.当前数值?760:510),usage)
+let dead=!test&&o.dead===true
+if(dead&&(!clean(o.deathQuote,100)||!o.story?.includes(o.deathQuote)||!/(死亡|死去|死了|离世|去世|身亡|断气|咽下.{0,5}最后一口气|停止了呼吸|气绝|陨落)/.test(o.deathQuote)))throw Error('死亡未确认')
+if(dead)o.choices=[]
+if(!clean(o.story))throw Error('正文缺失。')
+let story=o.story.trim()
+if(!test&&Array.from(story).length>p.hi&&!(o.changes?.length||pl.trade||dead||o.items?.length||o.views?.length||o.later||o.fact||o.place)){
+let cut=limitText(story,p.hi)
+if(/[。！？…][”」』]?$/.test(cut)&&cut.length>=p.lo){story=cut;o.choices=['继续观察','留意周围的动静'];o.decision=true}
+}
+if(story.length>Math.max(1800,p.hi*3))throw Error('正文超长，已保留草稿。')
+if(!test&&w.log.slice(-5).some(x=>x.story===story))throw Error('正文和前文重复。')
+o.memo=clean(o.memo,80)||story.slice(-70)
+o.choices=dead?[]:[...new Set((Array.isArray(o.choices)?o.choices:[]).filter(x=>typeof x==='string'&&x.trim()&&x.length<=60))].slice(0,3)
+if(!dead&&!o.choices.length){o.choices=['观察周围的变化','先听听动静'];o.decision=true}
+if(dead&&!story.includes(o.deathQuote))throw Error("死亡描述被截断")
+let e={story,dead,pick:o.pick===2&&o.choices.length>=2?1:0,decision:!dead&&o.decision===true,memo:story===o.story.trim()?o.memo:story.slice(-70),choices:o.choices,tokens:usage.tokens}
+if(!dead&&!test&&o.twist===true&&!pl.surprise)throw Error('转折过密')
+if(!test&&data.当前数值){
+if(pl.trade)o.changes=pl.trade
+if(!Array.isArray(o.changes))throw Error('数值记录缺失')
+if(w.path===8&&!pl.trade&&o.changes.some(d=>/提现|兑换/.test(String(d?.[2])))){
+let coins=o.changes.find(d=>d?.[0]==='铜币')?.[1],cash=o.changes.find(d=>d?.[0]==='现金（元）')?.[1]
+if(!(coins<0&&coins%100===0&&cash===-coins/100))throw Error('数值兑换比例不符')
+}
+if(o.changes.length&&story!==o.story.trim())throw Error('数值变化对应的正文过长，请重试')
+e.changes=o.changes
+ledger(w,[...w.log,e])
+}
+if(!test&&story!==o.story.trim())timeline(w,data.尝试,{},e)
+if(!test&&story===o.story.trim()){
+timeline(w,data.尝试,o,e)
+records(w,pl.state,e,o,pl,data.尝试)
+if(clean(o.place,30)&&story.includes(o.place)&&(data.尝试.includes(o.place)||/到达|抵达|来到|走进/.test(story)))w.place=clean(o.place,30)
+}
+return e}
+function firstTrade(w,a){
+if(w.path!==8||w.log.length||JSON.stringify(w.gift?.rows)!==JSON.stringify(kits['铜币提现']))return
+return [
+[['铜币',-1000,'兑换现金'],['现金（元）',10,'铜币到账']],
+[['铜币',150,'跑商收入350扣成本200'],['商誉',1,'完成新手商路']],
+[['现金（元）',-60,'代缴摊位费']]
+][openings[3].slice(3).indexOf(a)]
+}
+async function turn(id,a){
+if(!key||!a||busy||!read(id)||ended(read(id))||chapter!==read(id).log.length)return
+let unsaved=localGet('pending'+id)
+if(unsaved?.rev===read(id).rev){recovery(read(id),unsaved);$('readError').scrollIntoView();return}
+$('readError').replaceChildren()
+localPut('input'+id,a);$('action').value=a
+busy=true
+try{
+if(navigator.locks)await navigator.locks.request('shiye-'+id,{ifAvailable:true},lock=>{if(!lock)throw Error('存档正在另一个窗口续写。');return advance(id,a)})
+else await advance(id,a)
+}catch(err){$('readError').textContent=failure(err)}finally{busy=false}
+}
+async function advance(id,a){
+if(db&&(await resultOf(db.transaction('worlds').objectStore('worlds').get(id)))?.rev!==read(id).rev)throw Error('存档已更新，请刷新页面。')
+let w=read(id),stamp=w.rev,result='',s=people(w),pl=plan(w,s,a)
+pl.state=s;pl.usage={};pl.trade=trade(w,a)
+result=discover(w,a)
+if(a==='前往'+w.dest&&w.place!==w.dest){w.place=w.dest;result='你来到'+w.dest+'。'}
+let success=false;writing('正在续写');document.body.inert=true;$('status').textContent='正在续写…'
+try{
+let e=await request(key,modelName,context(w,a,result,pl),w,pl)
+if(key&&pl.surprise)e.twist=true
+if(key&&result){e.story=result+'\n\n'+e.story;e.memo=(result+e.memo).slice(0,80)}
+if(w.hidden.filter(x=>!w.known.includes(x)).some(h=>h&&JSON.stringify(e).includes(h)))throw Error('剧透')
+if(read(id)?.rev!==stamp)throw Error('存档已改变。')
+let event={...e,action:a};w.log.push(event);w.date=Date.now()
+let pending={rev:w.rev,event,story:e.story,patch:{date:w.date,clock:w.clock,items:w.items,known:w.known,place:w.place}}
+localPut('pending'+id,pending)
+if(!await save(w)){recovery(w,pending);return}
+success=true;clearTurn(id);foldPage(1)
+}catch(err){
+let note=failure(err)+' 本轮未保存。'
+$('status').textContent=note
+let story=''
+try{story=clean(parseReply(pl.usage.raw).story,4000)}catch{}
+if(!story&&pl.usage.raw){let partial=pl.usage.raw.match(/"story"\s*:\s*"((?:[^"\\]|\\.)*)/);if(partial)try{story=JSON.parse('"'+partial[1]+'"').slice(0,4000)}catch{}}
+if(story&&err.message!=='剧透'&&!w.hidden.some(s=>s&&story.includes(s))){
+let pending={rev:w.rev,story};localPut('pending'+id,pending);recovery(w,pending)}
+$('readError').prepend(note)
+}finally{
+let u=localGet('usage'+id)||{},v=pl.usage
+localPut('usage'+id,{calls:(u.calls||0)+1,input:(u.input||0)+(v.input||0),output:(u.output||0)+(v.output||0),fail:(u.fail||0)+(success?0:1)})
+writing('');document.body.inert=false
+if(success){await play(id);app.querySelector('.page > article:last-of-type')?.classList.add('fresh')}
+}}
+function connect(k){key=k;$('apiKey').value='';$('mode').textContent=k?'AI 已开启 · 设置':'只读 · 连接 AI';$('settings').close();if(app.dataset.id)play(app.dataset.id);else if(!$('newbook')||!key)home()}
+async function testKey(){let k=$('apiKey').value.trim();if(!k||busy)return;busy=true;$('notice').textContent='测试中…';try{await request(k,modelName,'测试：天亮了');busy=false;if($('settings').open)connect(k);$('notice').textContent='测试成功'}catch(e){$('notice').textContent=e.message.startsWith('接口')?e.message:'未连接。请检查网络和 API Key 后重试。'}finally{busy=false}}
+
+openShelf().catch(()=>app.textContent='书架打开失败，请检查浏览器存储权限，原数据未主动删除。')
+</script></html>
+
+
