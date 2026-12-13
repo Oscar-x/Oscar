@@ -1,5 +1,6 @@
 ﻿Set-Location (Split-Path $PSScriptRoot -Parent)
-Copy-Item -LiteralPath .\拾页.html -Destination .build/assets/index.html -Force
+$web = if (Test-Path -LiteralPath .\拾页.html) { ".\拾页.html" } else { ".\index.html" }
+Copy-Item -LiteralPath $web -Destination .build/assets/index.html -Force
 $ErrorActionPreference='Stop'
 $env:JAVA_HOME=(Resolve-Path .build/jdk17.0.21_1).Path
 $env:Path="$env:JAVA_HOME\bin;$env:Path"

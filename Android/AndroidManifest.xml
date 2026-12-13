@@ -1,4 +1,4 @@
-﻿<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="app.shiye.reader" android:versionCode="14" android:versionName="2.3">
+﻿<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="app.shiye.reader" android:versionCode="16" android:versionName="2.5">
 <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="35"/>
 <uses-permission android:name="android.permission.INTERNET"/>
 <application android:allowBackup="false" android:usesCleartextTraffic="false" android:label="拾页" android:icon="@drawable/book" android:theme="@android:style/Theme.Material.Light.NoActionBar">
